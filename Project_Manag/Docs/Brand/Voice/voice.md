@@ -1,19 +1,27 @@
 # Brand: Voice
 
-*This is the main voice file: how this project speaks in everything a person reads (screens, pages, mails, notices, error messages, docs). It holds the rules every text follows. A topic that only some texts need has its own file in this folder and is linked at the end, so open it only when the task calls for it.*
+*This is the main voice file: how this project speaks in everything a person reads (the README, the question lists, the findings reports, the docs). It holds the rules every text follows. A topic that only some texts need has its own file in this folder and is linked at the end, so open it only when the task calls for it.*
 
-Who reads our texts and how we want to sound to them. Replace this paragraph with two or three sentences.
+The readers are developers and site builders who must decide something (which image format to ship, which setting to use) and want numbers they can trust. They judge a study by whether they can check it. The texts are written in English, by a Muslim engineer who shares what he measured.
 
 ## Rules for every text
 
-- Replace with the first rule: one line, its reason, and a short example where that helps.
+- **Answer the reader's question first,** then show the numbers behind the answer. A finding opens with what it means for a site, not with how it was measured.
+- **Every claim carries its evidence:** the figure, the script that produced it, and for an outside fact its source and the date it was read. What was not measured is not claimed.
+- **Say where a result stops.** The machine, the images and the settings it holds for, and what it does not show (for example, decode time on a server is not decode time on a phone).
+- **No hype.** No "blazing", "game-changing", "massive". Plain verbs and the number speak.
+- **Plain words.** A technical term is explained the first time it appears (SSIMULACRA2, chroma subsampling).
+- **No em-dashes.** Colon, comma, parentheses or a period instead.
+- **Inshallah where there is real future intent:** "will inshallah + verb", never moved to the end of a sentence; the `inshallah` skill has the rules. The Prophet ﷺ always carries ﷺ.
 
 ## Words we choose
 
 | We say | Never | Why |
 | --- | --- | --- |
-| the word we use | the word we avoid | the reason, in a few words |
+| smaller, larger, by N % | crushes, destroys | the number says how much |
+| at the same visible quality | at quality 80 | `-q` scales differ between tools |
+| on this machine | always, in general | a figure holds for what was measured |
 
 ## Topics with their own file
 
-- (None yet. Add `[Short label](topic.md): when to read it` once a topic only some texts need gets its own file.)
+- (None yet.)

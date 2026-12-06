@@ -1,7 +1,7 @@
 # linker_Research
 
-A short summary of this area: what it covers, what kinds of tasks or questions belong here, and how it fits with adjacent areas. Replace this paragraph with the actual summary.
+Quick lookups that support the studies, one file per question, such as where a browser-support figure comes from or how a tool's quality setting maps to another's. The studies themselves are not here: each is a top-level folder (see [Study layout](../Architecture/study_Layout.md)).
 
 ## Docs
 
-- [Short label that explains why to click](path/to/doc.md): description that gives the reader enough to navigate
+- (None yet. Add `[Short label](file.md): what it answers` once a lookup is kept.)

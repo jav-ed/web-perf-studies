@@ -1,7 +1,7 @@
 # linker_Architecture
 
-A short summary of this area: what it covers, what kinds of tasks or questions belong here, and how it fits with adjacent areas. Replace this paragraph with the actual summary.
+How the repository is laid out: one top-level folder per study, each with the same inner shape, so a reader who knows one study finds their way in the next. The benchmarks run on g12; javPc is where the repository is edited and committed. How a measurement is taken (equal visible quality, repeats, server load) is a decision, not layout: see [Decisions](../Decisions/linker_Decisions.md).
 
 ## Docs
 
-- [Short label that explains why to click](path/to/doc.md): description that gives the reader enough to navigate
+- [Study layout](study_Layout.md): the folders every study has (its questions, scripts, test images with their licences, raw results, charts data, findings report), what is committed and what a script rebuilds into the gitignored `Generated/`, and where a run on g12 puts its output. Read it before adding a study or a file to one.

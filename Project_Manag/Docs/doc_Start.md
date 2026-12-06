@@ -11,12 +11,13 @@ Entry points:
 
 ## Docs
 
-- [Architecture](Architecture/linker_Architecture.md): structure, systems, technical layout, integration boundaries
-- [Brand](Brand/linker_Brand.md): how the project speaks and looks: the main voice file with the rules every text follows, and visual identity once it exists
-- [Decisions](Decisions/linker_Decisions.md): important decisions, tradeoffs, ADR-like notes
-- [Descr](Descr/linker_Descr.md): what the repo or product does, domain model, conceptual descriptions
-- [Research](Research/linker_Research.md): research, comparisons, external analysis
-- [Setup](Setup/linker_Setup.md): local setup, environment bootstrap, install steps, internal repo path shortcuts, and external reference clone manifests
+- [Architecture](Architecture/linker_Architecture.md): how the repository is laid out: one folder per study with the same inner shape (questions, scripts, images with licences, raw CSV, chart data, findings report), what is committed and what is rebuilt, and where the runs happen.
+- [Decisions](Decisions/linker_Decisions.md): the measurement rules every benchmark follows (lowest priority on the live server g12, repeats and medians, equal visible quality, the machine described) and why the studies are a public GitHub repository under the ISL-C licence.
+- [Descr](Descr/linker_Descr.md): what each study asks, starting with the image format questions. Read before planning or reporting a study.
+- [Brand](Brand/linker_Brand.md): the voice of the reports and the README: answer first, every claim with its evidence, where a result stops, no hype. Read before writing any text a person reads.
+- [Research](Research/linker_Research.md): quick lookups that support the studies, one file per question; empty so far.
+- [Setup](Setup/linker_Setup.md): the checkout paths on javPc and g12 (with the Codex worker target), external reference clones and the Scratch cleanup.
+- [Open issues](../Live_Working/open_Issues.md): the studies running and planned.
 
 ## Repo References
 
