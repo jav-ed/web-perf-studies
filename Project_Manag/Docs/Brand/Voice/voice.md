@@ -12,7 +12,8 @@ The readers are developers and site builders who must decide something (which im
 - **No hype.** No "blazing", "game-changing", "massive". Plain verbs and the number speak.
 - **Plain words.** A technical term is explained the first time it appears (SSIMULACRA2, chroma subsampling).
 - **No em-dashes.** Colon, comma, parentheses or a period instead.
-- **Inshallah where there is real future intent:** "will inshallah + verb", never moved to the end of a sentence; the `inshallah` skill has the rules. The Prophet ﷺ always carries ﷺ.
+- **We write as Muslims, in every text.** The `muslim-voice` skill applies to everything written here, the reports, the README, the docs and the commit messages included: Alhamdulillah, Mashallah and the other words where they carry meaning, Allah (not God), polite but not submissive, no "to be honest". The Prophet ﷺ always carries ﷺ.
+- **Inshallah where there is real future intent:** "will inshallah + verb", never moved to the end of a sentence, never on a measured fact; the `inshallah` skill has the rules.
 
 ## Words we choose
 

@@ -2,7 +2,7 @@
 
 *This `doc_Start.md` is the docs entry point, structured so an agent can quickly decide what to read and what to skip. It opens with a short summary of the repo and key entry-point files, then routes to each topic area through labeled links. Open a linker only when the task calls for it; the labels are written to make that decision possible without clicking.*
 
-Web_Perf_Studies holds reproducible web-performance studies, public on GitHub as `jav-ed/web-perf-studies`, whose findings become posts on javedab.com (the Jav_Web repository). Each study is a top-level folder with its questions, its scripts, its raw results (CSV) and a findings report. The benchmarks run on the server g12, not on the development machine. The first study compares image formats (JPEG, PNG, WebP, AVIF, JPEG XL); compression, lazy loading and SVG optimization may follow as their own folders.
+Web_Perf_Studies holds reproducible web-performance studies, public on GitHub as `jav-ed/web-perf-studies`, whose findings become posts on javedab.com (the Jav_Web repository). Each study is a top-level folder with its questions, its scripts, its raw results (CSV) and a findings report. The benchmarks run on the server g12, not on the development machine. The first study compares image formats (JPEG, PNG, WebP, AVIF, JPEG XL); compression, lazy loading and SVG optimization will inshallah follow as their own folders.
 
 Entry points:
 
