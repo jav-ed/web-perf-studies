@@ -1,0 +1,17 @@
+scenario,phase,image,width,height,profile,format,encoder,preset,effort,chroma,lossless_mode,decoder,quality,target,score,bytes,accepted_runs,attempts,median_time_ms,median_shell_wall_ms,median_peak_rss_kib,max_peak_rss_kib,min_load_1m,max_load_1m,status
+sharp_build_defaults,encode,lost_Horse_Valley,640,427,sharp_Jpeg,jpeg,sharp,default,optimize Huffman,4:2:0,false,,,,,72232,5,5,163.820152,229.08559600000444,76024,76524,1.98,1.98,complete
+sharp_build_defaults,encode,lost_Horse_Valley,640,427,sharp_Png,png,sharp,default,6,full,true,,,,,615482,5,5,173.441315,242.87310100000468,76072,76416,1.98,1.98,complete
+sharp_build_defaults,encode,lost_Horse_Valley,640,427,sharp_Webp,webp,sharp,default,4,4:2:0,false,,,,,65624,5,5,238.25066599999997,323.20012599998154,76272,76972,1.98,1.98,complete
+sharp_build_defaults,encode,lost_Horse_Valley,640,427,sharp_Avif,avif,sharp,default,4,4:4:4,false,,,,,28994,5,5,467.9298590000001,536.815780999983,95592,95864,1.98,2.14,complete
+sharp_build_defaults,encode,lost_Horse_Valley,1280,854,sharp_Jpeg,jpeg,sharp,default,optimize Huffman,4:2:0,false,,,,,245109,5,5,211.33531800000003,267.17793599999277,87300,87412,2.14,2.14,complete
+sharp_build_defaults,encode,lost_Horse_Valley,1280,854,sharp_Png,png,sharp,default,6,full,true,,,,,2457065,5,5,224.95503,285.4864069999894,84196,85224,2.14,2.21,complete
+sharp_build_defaults,encode,lost_Horse_Valley,1280,854,sharp_Webp,webp,sharp,default,4,4:2:0,false,,,,,211068,5,5,334.989603,387.005261000013,90164,90268,2.21,2.21,complete
+sharp_build_defaults,encode,lost_Horse_Valley,1280,854,sharp_Avif,avif,sharp,default,4,4:4:4,false,,,,,92226,5,5,1137.7249789999998,1198.8736979999812,148228,148476,2.21,2.35,complete
+sharp_build_defaults,encode,lost_Horse_Valley,2560,1709,sharp_Jpeg,jpeg,sharp,default,optimize Huffman,4:2:0,false,,,,,804911,5,5,907.430207,976.4987749999855,165388,165560,2.25,2.35,complete
+sharp_build_defaults,encode,lost_Horse_Valley,2560,1709,sharp_Png,png,sharp,default,6,full,true,,,,,9731676,5,5,864.8113229999999,934.5305669999798,152788,153332,2.14,2.25,complete
+sharp_build_defaults,encode,lost_Horse_Valley,2560,1709,sharp_Webp,webp,sharp,default,4,4:2:0,false,,,,,650818,5,5,1336.521674,1391.415501999989,152760,153332,2.05,2.14,complete
+sharp_build_defaults,encode,lost_Horse_Valley,2560,1709,sharp_Avif,avif,sharp,default,4,4:4:4,false,,,,,282249,5,5,3998.648254,4055.85361000002,322560,326544,1.96,2.42,complete
+sharp_build_defaults,encode,lost_Horse_Valley,3840,2563,sharp_Jpeg,jpeg,sharp,default,optimize Huffman,4:2:0,false,,,,,1598683,5,5,873.939061,935.3138130000152,187312,187628,2.38,2.42,complete
+sharp_build_defaults,encode,lost_Horse_Valley,3840,2563,sharp_Png,png,sharp,default,6,full,true,,,,,22018326,5,5,1009.716656,1092.6659059999802,154724,154820,2.35,2.38,complete
+sharp_build_defaults,encode,lost_Horse_Valley,3840,2563,sharp_Webp,webp,sharp,default,4,4:2:0,false,,,,,1226890,5,5,1896.105889,1958.1550839999982,159068,159324,2.06,2.35,complete
+sharp_build_defaults,encode,lost_Horse_Valley,3840,2563,sharp_Avif,avif,sharp,default,4,4:4:4,false,,,,,526110,5,5,5869.692402,5925.47680199999,459744,462804,2.06,2.54,complete

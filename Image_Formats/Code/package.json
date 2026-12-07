@@ -1,0 +1,9 @@
+{
+  "name": "web-perf-image-formats",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "sharp": "0.35.5",
+    "sharp-site": "npm:sharp@0.33.5"
+  }
+}

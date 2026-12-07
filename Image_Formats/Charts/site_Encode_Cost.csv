@@ -1,0 +1,7 @@
+scenario,phase,image,width,height,profile,format,encoder,preset,effort,chroma,lossless_mode,decoder,quality,target,score,bytes,accepted_runs,attempts,median_time_ms,median_shell_wall_ms,median_peak_rss_kib,max_peak_rss_kib,min_load_1m,max_load_1m,status
+site_default,encode,avatar,255,300,site_Avif,avif,sharp,deployed default,4,4:4:4,false,,,,74.05917328,3630,5,5,379.37816399999997,422.48367099999996,97968,98208,1.08,1.08,complete
+site_default,encode,avatar,255,300,site_Webp,webp,sharp,deployed default,4,4:2:0,false,,,,78.26903367,5932,5,5,14.912851000000003,59.427218000000266,55312,55388,1.08,1.08,complete
+site_default,encode,green_Landing,640,854,site_Avif,avif,sharp,deployed default,4,4:4:4,false,,,,68.61926232,71826,5,5,1079.5301909999998,1138.0634039999986,97404,97572,1.15,1.22,complete
+site_default,encode,green_Landing,640,854,site_Webp,webp,sharp,deployed default,4,4:2:0,false,,,,77.96480219,115886,5,5,105.73456999999999,156.34343600000102,66516,66624,1.2,1.2,complete
+site_default,encode,green_Landing,800,1067,site_Avif,avif,sharp,deployed default,4,4:4:4,false,,,,68.3399506,116348,5,5,1236.682141,1283.1595190000007,117380,120096,1.41,1.58,complete
+site_default,encode,green_Landing,800,1067,site_Webp,webp,sharp,deployed default,4,4:2:0,false,,,,77.88307684,188498,5,5,145.242404,189.07739800000127,69896,70184,1.58,1.58,complete

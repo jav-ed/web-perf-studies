@@ -1,0 +1,6 @@
+scenario,phase,image,width,height,profile,format,encoder,preset,effort,chroma,lossless_mode,decoder,quality,target,score,bytes,accepted_runs,attempts,median_time_ms,median_shell_wall_ms,median_peak_rss_kib,max_peak_rss_kib,min_load_1m,max_load_1m,status
+photo_prepared,decode,lost_Horse_Valley,1280,854,jpeg,jpeg,cjpeg,default,baseline,4:2:0,false,mjpeg,91,85,84.70443218,380141,5,5,5.75,121.53745200000412,68832,71512,1.56,1.56,complete
+photo_prepared,decode,lost_Horse_Valley,1280,854,webp,webp,cwebp,default,4,4:2:0,false,webp,92,85,85.37673404,365074,5,5,27.875,331.56366400000115,72404,72800,1.51,1.56,complete
+photo_prepared,decode,lost_Horse_Valley,1280,854,avif,avif,avifenc,default,6,4:4:4,false,libdav1d,74,85,85.06226357,267413,5,5,25.25,308.2472599999892,84148,84664,1.51,1.51,complete
+photo_prepared,decode,lost_Horse_Valley,1280,854,jxl,jxl,cjxl,default,7,full,false,libjxl,89,85,85.10059739,245692,5,5,13.5,228.61460899999656,91612,93068,1.51,1.51,complete
+photo_prepared,decode,lost_Horse_Valley,1280,854,png,png,oxipng,default,2,full,true,png,,100,100,1813382,5,5,22.875,295.3298749999958,85960,86024,1.47,1.51,complete

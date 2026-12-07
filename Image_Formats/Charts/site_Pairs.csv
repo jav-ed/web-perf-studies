@@ -1,0 +1,4 @@
+asset,width,height,avif_bytes,webp_bytes,webp_over_avif,avif_score,webp_score,avif_replay_bytes,webp_replay_bytes,avif_replay_score,webp_replay_score,avif_replay_byte_match,webp_replay_byte_match,avif_current_bytes,webp_current_bytes,avif_current_score,webp_current_score,avif_current_byte_match,webp_current_byte_match
+avatar,255,300,3630,5932,1.634159779614325,74.05917328,78.26903367,3630,5932,74.05917328,78.26903367,true,true,4189,5932,75.84889433,78.26903367,false,true
+green_Landing,640,854,71826,115886,1.6134268927686353,68.61926232,77.96480219,71826,115886,68.61926232,77.96480219,true,true,59220,115886,64.81239151,77.96480219,false,true
+green_Landing,800,1067,116348,188498,1.6201223914463505,68.3399506,77.88307684,116348,188498,68.3399506,77.88307684,true,true,94946,188498,64.26611136,77.88307684,false,true

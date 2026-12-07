@@ -1,0 +1,5 @@
+format,profile,images,measured_widths,files_per_image,seconds_per_100_images,total_bytes_per_image
+jpeg,sharp_Jpeg,100,640 1280 2560 3840,4,215.6524738,2720935
+png,sharp_Png,100,640 1280 2560 3840,4,227.29243240000002,34822549
+webp,sharp_Webp,100,640 1280 2560 3840,4,380.5867832,2154400
+avif,sharp_Avif,100,640 1280 2560 3840,4,1147.3995493999998,929579

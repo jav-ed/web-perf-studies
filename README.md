@@ -4,7 +4,7 @@ Measured answers to the questions a website builder has about performance: which
 
 | Study | Folder | State |
 |---|---|---|
-| Image formats (JPEG, PNG, WebP, AVIF, JPEG XL) | [Image_Formats](Image_Formats/questions.md) | running |
+| Image formats (JPEG, PNG, WebP, AVIF, JPEG XL) | [Image_Formats](Image_Formats/questions.md) | done |
 
 Every figure names the machine it was measured on, and a script in this repository reproduces it. The findings feed posts on [javedab.com](https://javedab.com).
 
