@@ -7,7 +7,7 @@ import { Study_Dir } from "./Results/Csv";
 
 const [step = "all", ...extra] = process.argv.slice(2);
 const Steps = ["all", "browser", "core", "widths", "timing", "site", "inventory", "charts", "crops", "smoke",
-  "phone-inputs", "phones", "phone-timing", "phone-charts", "phone-crop", "phone-sevenfold", "own-phones"];
+  "phone-inputs", "phones", "phone-timing", "phone-charts", "phone-crop", "phone-sevenfold", "own-phones", "own-phone-crop"];
 const valid_Args = step === "inventory" || step === "own-phones" ? extra.length === 1
   : extra.length === 0 || (extra.length === 1 && ((step === "phones" && extra[0] === "--resume")
     || (step === "phone-inputs" && extra[0] === "--download")));
@@ -47,6 +47,7 @@ if (step === "phone-sevenfold") await (await import("./Measure/Phones")).probe_S
 if (step === "phone-charts") (await import("./Results/Phone_Charts")).build_Phone_Charts(paths);
 if (step === "phone-crop") await (await import("./Results/Phone_Crop")).build_Phone_Crop(paths);
 if (step === "own-phones") await (await import("./Measure/Own_Photos")).run_Own_Photos(paths, extra[0]);
+if (step === "own-phone-crop") await (await import("./Results/Phone_Crop")).build_Phone_Crop(paths, "own");
 if (step === "all" || step === "charts") await (await import("./Results/Charts")).build_Charts(paths);
 if (step === "crops") {
   const { read_Samples } = await import("./Results/Charts");

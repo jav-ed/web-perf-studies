@@ -1,0 +1,3 @@
+image,sharp_version,format,quality,frame_width,frame_height,crop_left,crop_top,crop_width,crop_height,frame_bytes,frame_score
+phone_07,0.35.5,avif,50,1668,938,56,94,424,296,136782,65.48325921
+phone_07,0.35.5,webp,80,1668,938,56,94,424,296,281316,76.59442799

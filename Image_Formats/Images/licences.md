@@ -34,6 +34,27 @@ The originals in `Images/Phones/` match the pinned SHA-256 values. The download 
 | `Phones/moon.jpg` | Low-light sky and trees | 4080 × 3072 | 3,629,037 | Google Pixel 8, ISO 2903 | Anonymous0006, CC0 1.0. [Source and licence](https://commons.wikimedia.org/w/index.php?title=File:Night_capture_of_moon.jpg&oldid=1019287755) |
 | `Phones/train.jpg` | Train carriage interior with mixed light and repeated fabrics | 4032 × 3024 | 2,531,434 | Apple iPhone 12 Pro, ISO 64 | Myaj47, CC0 1.0. [Source and licence](https://commons.wikimedia.org/w/index.php?title=File:Class_805_Standard_Class_Interior.jpg&oldid=1126631882) |
 
+## The author's own phone photos
+
+These repository copies retain the full display dimensions and the camera model when the original records it. Orientation is baked into the pixels. PNG preserves the complete frame where rotating a JPEG losslessly would trim an edge. The measurements use the source files. The 16-photo set tops out at 3968 px, below the 6016 px breakpoint.
+
+| Copy | Dimensions | Copy bytes | Camera model | Author and licence |
+|---|---:|---:|---|---|
+| [phone_01.jpg](Own_Phone/phone_01.jpg) | 3968 × 2232 | 1,156,339 | SM-G975F | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_03.png](Own_Phone/phone_03.png) | 1564 × 3392 | 6,239,633 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_04.jpg](Own_Phone/phone_04.jpg) | 2544 × 2544 | 1,126,814 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_05.jpg](Own_Phone/phone_05.jpg) | 2544 × 2544 | 738,428 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_06.jpg](Own_Phone/phone_06.jpg) | 2544 × 2544 | 2,980,045 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_07.jpg](Own_Phone/phone_07.jpg) | 3392 × 1908 | 2,966,168 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_08.png](Own_Phone/phone_08.png) | 1908 × 3392 | 4,062,402 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_09.png](Own_Phone/phone_09.png) | 1908 × 3392 | 7,926,274 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_10.png](Own_Phone/phone_10.png) | 1908 × 3392 | 7,783,937 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_11.png](Own_Phone/phone_11.png) | 1908 × 3392 | 7,363,642 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_12.png](Own_Phone/phone_12.png) | 1908 × 3392 | 8,344,418 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_13.png](Own_Phone/phone_13.png) | 1908 × 3392 | 8,588,797 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_14.png](Own_Phone/phone_14.png) | 1908 × 3392 | 7,185,489 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+| [phone_15.png](Own_Phone/phone_15.png) | 1908 × 3392 | 7,911,144 | Galaxy S24+ | Author's own photo under [ISL-C](../../LICENSE) |
+
 ## Published crops
 
 | Published crop | Source and licence |
@@ -46,3 +67,4 @@ The originals in `Images/Phones/` match the pinned SHA-256 values. The download 
 | [Gradient near 85](../Charts/crop_gradient_85.png) | Derived from the generated study gradient under ISL-C |
 | [Transparency near 85](../Charts/crop_transparency_85.png) | Derived from the generated study transparency figure under ISL-C |
 | [Phone defaults](../Charts/crop_Phone_Defaults.png) | Derived from `Phones/library.jpg` by Perituss, CC0 1.0 |
+| [Author's phone defaults](../Charts/crop_Own_Phone_Defaults.png) | Derived from the author's photo `Own_Phone/phone_07.jpg` under [ISL-C](../../LICENSE) |

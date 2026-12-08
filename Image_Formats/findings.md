@@ -232,21 +232,27 @@ On the laptop, Sharp 0.35.5 took **9.26–56.64 s** for a native AVIF and **1.20
 
 ### 6.5 The author's own phone photos
 
-In this second set, the default WebP files ranged from **1.43–5.88×** the size of AVIF in Sharp 0.33.5 and **1.45–2.78×** in 0.35.5. Each version contributed **76** pairs. With 0.35.5, AVIF scored higher in **14 of 76** pairs. With 0.33.5, WebP scored higher in every pair. [Aggregate byte counts and score differences](Charts/own_Phone_Defaults.csv)
+In this second set, the default WebP files ranged from **1.43–5.88×** the size of AVIF in Sharp 0.33.5 and **1.45–2.78×** in 0.35.5. Each version contributed **80** pairs across 76 breakpoint frames and four selected native frames. With 0.35.5, AVIF scored higher in **15 of 80** pairs. With 0.33.5, WebP scored higher in every pair. [Aggregate byte counts and score differences](Charts/own_Phone_Defaults.csv)
 
-The **17** files are **16 JPEGs and one PNG**, ranging from **0.61 to 7.56 MB**. Sixteen native widths were under 6016 px. The additional 8160 px original could use the whole breakpoint ladder. Every fitting breakpoint contributes to the overall figures. The per-width figures use groups of at least three photos, and the overall medians count each photo-width pair equally. [Input counts](Data/own_Phone_Corpus.csv), [measurement code](Code/Measure/Own_Photos.ts), [summary code](Code/Results/Own_Phone_Summary.ts)
+The **17** files are **16 JPEGs and one PNG**, ranging from **0.61 to 7.56 MB**. The **8160 × 3768** original was the only one to reach 6016 px. It was measured at all 11 breakpoints and at native width with the defaults in both Sharp versions. Its native frame also contributed to the matched results at scores 75 and 85. The per-width figures use groups of at least three photos, and the overall medians count each photo-width pair equally. [Input counts](Data/own_Phone_Corpus.csv), [measurement code](Code/Measure/Own_Photos.ts), [summary code](Code/Results/Own_Phone_Summary.ts)
+
+The original 16 topped out at 3968 px. The repository contains 14 reviewed, metadata-stripped copies. The measurements use the source files. Each point in the defaults chart represents a photo at one encoded width. [Photo copies and licence](Images/licences.md#the-authors-own-phone-photos), [defaults chart](Charts/own_Phone_Defaults_By_Photo.png), [default pairs by photo](Charts/own_Phone_Defaults_By_Photo.csv), [scored encodes](Data/own_Phone_Quality.csv)
 
 | Sharp | Default pairs | Median WebP bytes ÷ AVIF bytes | Median WebP score minus AVIF |
 |---|---:|---:|---:|
-| 0.33.5 | 76 | 2.07× | 8.56 points |
-| 0.35.5 | 76 | 1.91× | 4.68 points |
+| 0.33.5 | 80 | 2.09× | 8.59 points |
+| 0.35.5 | 80 | 1.91× | 4.60 points |
 
-All **four** selected native frames bracketed both target scores in both versions. At score 85 the median ratio was about **1.3×**, with one range extending below 1. [Native matched aggregates](Charts/own_Phone_Matched.csv)
+All **four** selected native frames bracketed both target scores in both versions. At score 85 the median ratio was about **1.3×**, with one range extending below 1. [Native matched aggregates](Charts/own_Phone_Matched.csv), [matched sizes by photo](Charts/own_Phone_Matched_By_Photo.csv)
 
 | Sharp | Score 75 median (range) | Score 85 median (range) |
 |---|---:|---:|
 | 0.33.5 | 1.54× (1.06–2.16×) | 1.30× (0.95–3.49×) |
 | 0.35.5 | 1.59× (1.18–2.03×) | 1.31× (1.08–3.60×) |
+
+![Two 1:1 crops compare the default AVIF and WebP on the author's own photo](Charts/crop_Own_Phone_Defaults.png)
+
+The 1668 px example shows more fine texture in the default WebP leaves. The labels report each full frame's bytes and score. [Crop coordinates](Charts/crop_Own_Phone_Defaults.csv), [photo copy](Images/Own_Phone/phone_07.jpg)
 
 ## Material for the posts
 

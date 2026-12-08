@@ -8,19 +8,26 @@ import { decode_Pixels } from "../Measure/Quality";
 import { read_Samples } from "./Charts";
 import { write_Csv } from "./Csv";
 
-const Example = { image: "library", width: 8064, area: { left: 1640, top: 3360, width: 424, height: 296 } };
+const Public_Example = { image: "library", width: 8064, area: { left: 1640, top: 3360, width: 424, height: 296 } };
+const Own_Example = { image: "phone_07", width: 1668, area: { left: 56, top: 94, width: 424, height: 296 } };
 
-export async function build_Phone_Crop(paths: Paths) {
+export async function build_Phone_Crop(paths: Paths, set: "public" | "own" = "public") {
   require_Programs(["nice", "ionice", "avifdec"]);
-  const rows = read_Samples(join(paths.data, "phone_Quality.csv"));
+  const own = set === "own";
+  const { image, width, area } = own ? Own_Example : Public_Example;
+  if (own && !await Bun.file(join(paths.images, "Own_Phone", `${image}.jpg`)).exists()) {
+    throw new Error(`The own-phone crop requires the reviewed copy of ${image} in Images/Own_Phone/.`);
+  }
+  const measurements = join(paths.generated, own ? "Own_Phone_Measurements" : "Phones");
+  const rows = read_Samples(own ? join(measurements, "quality.csv") : join(paths.data, "phone_Quality.csv"));
+  const stem = own ? "crop_Own_Phone_Defaults" : "crop_Phone_Defaults";
   const pair = Phone_Pairs[1];
   const panels = [
     { format: "avif", name: "AVIF", profile: pair.avif, quality: Phone_Default_Quality.avif },
     { format: "webp", name: "WebP", profile: pair.webp, quality: Phone_Default_Quality.webp },
   ] as const;
-  const temporary = join(paths.generated, "Phones", "Crop");
+  const temporary = join(measurements, "Crop");
   await mkdir(temporary, { recursive: true });
-  const { image, width, area } = Example;
   const gap = 12;
   const caption_Height = 48;
   const inputs = [];
@@ -29,7 +36,7 @@ export async function build_Phone_Crop(paths: Paths) {
     const sample = rows.find((row) => row.role === "default" && row.image === image && row.width === width
       && row.profile === panel.profile);
     if (!sample || sample.status !== "ok" || sample.score === undefined || !sample.bytes) {
-      throw new Error(`Missing the ${panel.name} default encode for ${image}, ${width}px, Sharp ${pair.version}. Complete the phones step.`);
+      throw new Error(`Missing the ${panel.name} default encode for ${image}, ${width}px, Sharp ${pair.version}. Complete the ${own ? "own-phones" : "phones"} step.`);
     }
     const output = join(temporary, `${image}-${panel.format}.png`);
     await decode_Pixels(sample.path, panel.format, output);
@@ -50,6 +57,6 @@ export async function build_Phone_Crop(paths: Paths) {
       crop_width: area.width, crop_height: area.height, frame_bytes: sample.bytes, frame_score: sample.score });
   }
   await sharp({ create: { width: 2 * area.width + gap, height: area.height + caption_Height, channels: 3, background: "#ffffff" } })
-    .composite(inputs).png().toFile(join(paths.charts, "crop_Phone_Defaults.png"));
-  write_Csv(join(paths.charts, "crop_Phone_Defaults.csv"), crop_Rows);
+    .composite(inputs).png().toFile(join(paths.charts, `${stem}.png`));
+  write_Csv(join(paths.charts, `${stem}.csv`), crop_Rows);
 }

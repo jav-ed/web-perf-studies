@@ -58,18 +58,19 @@ bun run_Study.ts phone-crop
 
 ## Author's own phone photos
 
-Place the 17 originals in the repository root's `Generated/Own_Photos/`. Set `study_selection` to the four chosen 1-based positions after sorting the input filenames. Run the study on the originals to preserve their colours and orientation. The author can regenerate the published aggregate CSVs with the same files and selection. Individual measurements, references and encodes go under `Image_Formats/Generated/Own_Phone_Measurements/`.
+Place the 17 originals in the repository root's `Generated/Own_Photos/`. Set `study_selection` to the four chosen 1-based positions after sorting the input filenames. Run the study on the originals to preserve their colours and orientation. The same files and selection rebuild the published CSVs. The full log, references and encodes go under `Image_Formats/Generated/Own_Phone_Measurements/`.
 
 ```sh
 systemd-run --user --scope -p MemoryMax=8G -p MemorySwapMax=0 -- \
   nice -n 19 ionice -c 3 env SHARP_IGNORE_GLOBAL_LIBVIPS=1 bun run_Study.ts own-phones "$study_selection"
+bun run_Study.ts own-phone-crop
 ```
 
-Every fitting breakpoint is measured at the two defaults. The selected four are also measured at native size for scores 75 and 85. The public CSVs report ratios or bytes for groups of at least three photos, plus coverage counts. [Aggregate method](Results/Own_Phone_Summary.ts)
+Every fitting breakpoint is measured at the two defaults. The selected four also contribute native-width defaults and matched scores of 75 and 85. The overall default figures count each photo-width pair once. The detail CSVs use numbered photo IDs and contain the scores, sizes and encode settings. Photo IDs match the basenames of the reviewed copies where available. The crop uses the recorded 1668 px AVIF and WebP defaults for the reviewed `phone_07`. [Scored encodes](../Data/own_Phone_Quality.csv), [default data](../Charts/own_Phone_Defaults_By_Photo.csv), [matched data](../Charts/own_Phone_Matched_By_Photo.csv), [photo licences](../Images/licences.md#the-authors-own-phone-photos)
 
 ## PNG charts
 
-From `Image_Formats/Code/`, render the PNGs from the existing chart CSVs with uv and the locked Matplotlib environment. Use `round-one` or `phones` as the argument to draw one set.
+From `Image_Formats/Code/`, render the PNGs from the existing chart CSVs with uv and the locked Matplotlib environment. Use `round-one`, `phones` or `own-phones` as the argument to draw one set.
 
 ```sh
 uv run --locked --script Results/Plot/plot_Charts.py all

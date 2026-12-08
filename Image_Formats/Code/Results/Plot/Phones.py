@@ -109,3 +109,21 @@ def plot_Phones():
     phone_Matched()
     phone_Gap()
     phone_Cost()
+
+
+def plot_Own_Phones():
+    rows = read_Chart("own_Phone_Defaults_By_Photo")
+    figure, axes = plt.subplots(1, 2, sharex=True, sharey=True, figsize=(10, 4), layout="constrained")
+    for axis, version in zip(axes, Versions, strict=True):
+        pairs = [row for row in rows if row["sharp_version"] == version]
+        if not pairs:
+            raise ValueError(f"Missing default pairs for the author's photos on Sharp {version}.")
+        x = [float(row["webp_bytes_over_avif"]) for row in pairs]
+        y = [float(row["webp_score_minus_avif"]) for row in pairs]
+        axis.scatter(x, y, s=22, facecolors="none", edgecolors=Ink, linewidths=0.85)
+        axis.axhline(0, color=Grey, linewidth=0.9)
+        axis.axvline(1, color=Grey, linewidth=0.9)
+        axis.set(title=f"Sharp {version}", xlabel="WebP bytes ÷ AVIF bytes")
+        grid(axis, "both")
+    axes[0].set_ylabel("WebP minus AVIF (SSIMULACRA2 points)")
+    save_Figure(figure, "own_Phone_Defaults_By_Photo", "Default size and quality gaps on the author’s phone photos")

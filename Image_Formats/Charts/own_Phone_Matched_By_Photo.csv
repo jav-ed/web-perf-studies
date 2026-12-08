@@ -1,0 +1,17 @@
+set,image,sharp_version,width_px,height_px,target_score,avif_bytes,webp_bytes,webp_bytes_over_avif,status
+Author's own phone photos,phone_01,0.33.5,3968,2232,75,86627,187039,2.159130525124961,matched
+Author's own phone photos,phone_07,0.33.5,3392,1908,75,1170273,1237298,1.0572729610954026,matched
+Author's own phone photos,phone_08,0.33.5,1908,3392,75,208720,364235,1.7450891146032963,matched
+Author's own phone photos,phone_17,0.33.5,8160,3768,75,2184740,2915449,1.3344603934564296,matched
+Author's own phone photos,phone_01,0.33.5,3968,2232,85,198349,692105,3.4893294143151716,matched
+Author's own phone photos,phone_07,0.33.5,3392,1908,85,1871460,2033184,1.0864159533198678,matched
+Author's own phone photos,phone_08,0.33.5,1908,3392,85,611210,921267,1.5072839122396557,matched
+Author's own phone photos,phone_17,0.33.5,8160,3768,85,6134500,5834058,0.9510242073518624,matched
+Author's own phone photos,phone_01,0.35.5,3968,2232,75,92223,187039,2.028116630341672,matched
+Author's own phone photos,phone_07,0.35.5,3392,1908,75,1049609,1237298,1.1788180169949,matched
+Author's own phone photos,phone_08,0.35.5,1908,3392,75,204835,364235,1.778187321502673,matched
+Author's own phone photos,phone_17,0.35.5,8160,3768,75,2073434,2915449,1.4060968422433509,matched
+Author's own phone photos,phone_01,0.35.5,3968,2232,85,192121,692105,3.6024432519089533,matched
+Author's own phone photos,phone_07,0.35.5,3392,1908,85,1791198,2033184,1.135097292426633,matched
+Author's own phone photos,phone_08,0.35.5,1908,3392,85,621693,921267,1.4818680602805565,matched
+Author's own phone photos,phone_17,0.35.5,8160,3768,85,5411042,5834058,1.0781764399537095,matched
