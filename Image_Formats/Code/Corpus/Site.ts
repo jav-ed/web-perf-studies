@@ -12,7 +12,7 @@ import { time_Encode } from "../Measure/Timing";
 const Release = "2026-11-27_p118_d551d238";
 const Checkout = "c6d71b27";
 const Historical_Checkout = "18b94c45";
-const Pictures = [
+export const Pictures = [
   { id: "avatar", stem: "avatar.BSDiTWKh", width: 255, avif: "1fCY8s", webp: "2taDwE", duplicate: "26M0Pb" },
   { id: "green_Landing", stem: "green_Landing.CDNcCwb7", width: 640, avif: "19h06z", webp: "Z2wdwNS", duplicate: "Z20vaTa" },
   { id: "green_Landing", stem: "green_Landing.CDNcCwb7", width: 800, avif: "1xTnHI", webp: "ZEe9WW", duplicate: "ZD6Xru" },

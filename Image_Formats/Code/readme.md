@@ -68,9 +68,26 @@ bun run_Study.ts own-phone-crop
 
 Every fitting breakpoint is measured at the two defaults. The selected four also contribute native-width defaults and matched scores of 75 and 85. The overall default figures count each photo-width pair once. The detail CSVs use numbered photo IDs and contain the scores, sizes and encode settings. Photo IDs match the basenames of the reviewed copies where available. The crop uses the recorded 1668 px AVIF and WebP defaults for the reviewed `phone_07`. [Scored encodes](../Data/own_Phone_Quality.csv), [default data](../Charts/own_Phone_Defaults_By_Photo.csv), [matched data](../Charts/own_Phone_Matched_By_Photo.csv), [photo licences](../Images/licences.md#the-authors-own-phone-photos)
 
+## AVIF quality against WebP q80
+
+From `Image_Formats/Code/`, use the laptop tools above and the same 17 phone originals. The sweep scores AVIF q50, q55, q60, q65 and q70 against WebP q80 with Sharp 0.35.5. It records both requested and actual widths, with the latter capped at the source width as in Astro. The `--resume` argument uses the saved encodes and scores from an interrupted sweep with the same inputs.
+
+```sh
+systemd-run --user --scope -p MemoryMax=8G -p MemorySwapMax=0 -- \
+  nice -n 19 ionice -c 3 env SHARP_IGNORE_GLOBAL_LIBVIPS=1 bun run_Study.ts avif-quality
+```
+
+The timing step takes five accepted measurements of q50 and the quality selected in [group 7](../findings.md#7-which-avif-quality-matches-the-webp-fallback), from decode through the encoded buffer, for both timing cases.
+
+```sh
+systemd-run --user --scope -p MemoryMax=8G -p MemorySwapMax=0 -- \
+  nice -n 19 ionice -c 3 env SHARP_IGNORE_GLOBAL_LIBVIPS=1 bun run_Study.ts avif-quality-timing 65
+uv run --locked --script Results/Plot/plot_Charts.py avif-quality
+```
+
 ## PNG charts
 
-From `Image_Formats/Code/`, render the PNGs from the existing chart CSVs with uv and the locked Matplotlib environment. Use `round-one`, `phones` or `own-phones` as the argument to draw one set.
+From `Image_Formats/Code/`, render the PNGs from the existing chart CSVs with uv and the locked Matplotlib environment. Use `round-one`, `phones`, `own-phones` or `avif-quality` as the argument to draw one set.
 
 ```sh
 uv run --locked --script Results/Plot/plot_Charts.py all

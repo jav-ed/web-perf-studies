@@ -78,6 +78,8 @@ The native timing run on 2026-12-07 kept **80 of 164 attempts**. Each of the 16 
 
 The public scoring finished from its checkpoint on 2026-12-08. The author's photos were scored the same day under another 8 GiB scope. It peaked at **5.78 GiB** with zero OOM events. [Public quality measurements](Data/phone_Quality.csv), [author's aggregate measurements](Charts/own_Phone_Defaults.csv)
 
+The AVIF quality sweep used the same laptop on 2026-12-08. Its scoring scope peaked at **3.42 GiB**. The separate timing retry peaked at **0.33 GiB**. Both scopes recorded zero OOM events. The timing retry kept 20 of 22 attempts under the same load rule. Accepted one-minute load values ranged from **6.06 to 7.56**. [AVIF quality scores](Data/avif_Quality_Sweep.csv), [timing repetitions](Data/avif_Quality_Timings.csv)
+
 ### Laptop tools
 
 | Tool | Version and source |

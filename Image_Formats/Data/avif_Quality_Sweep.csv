@@ -1,0 +1,319 @@
+set,image,requested_width_px,width_px,height_px,sharp_version,effort,format,quality,chroma,bytes,score
+Public phone photos,tagaytay,640,640,480,0.35.5,4,webp,80,4:2:0,89088,75.37393727
+Public phone photos,tagaytay,640,640,480,0.35.5,4,avif,50,4:4:4,39299,60.44879041
+Public phone photos,tagaytay,640,640,480,0.35.5,4,avif,55,4:4:4,48265,66.03935755
+Public phone photos,tagaytay,640,640,480,0.35.5,4,avif,60,4:4:4,60553,72.41384168
+Public phone photos,tagaytay,640,640,480,0.35.5,4,avif,65,4:4:4,69633,75.73003818
+Public phone photos,tagaytay,640,640,480,0.35.5,4,avif,70,4:4:4,86254,80.69277926
+Public phone photos,tagaytay,1280,1280,960,0.35.5,4,webp,80,4:2:0,353552,74.18023666
+Public phone photos,tagaytay,1280,1280,960,0.35.5,4,avif,50,4:4:4,164226,59.93078612
+Public phone photos,tagaytay,1280,1280,960,0.35.5,4,avif,55,4:4:4,198905,66.06903819
+Public phone photos,tagaytay,1280,1280,960,0.35.5,4,avif,60,4:4:4,249033,72.7483391
+Public phone photos,tagaytay,1280,1280,960,0.35.5,4,avif,65,4:4:4,281923,75.97610806
+Public phone photos,tagaytay,1280,1280,960,0.35.5,4,avif,70,4:4:4,343871,80.72341175
+Public phone photos,tagaytay,1920,1920,1440,0.35.5,4,webp,80,4:2:0,791732,74.06747174
+Public phone photos,tagaytay,1920,1920,1440,0.35.5,4,avif,50,4:4:4,380313,60.72941142
+Public phone photos,tagaytay,1920,1920,1440,0.35.5,4,avif,55,4:4:4,454915,66.69410167
+Public phone photos,tagaytay,1920,1920,1440,0.35.5,4,avif,60,4:4:4,560664,73.02842736
+Public phone photos,tagaytay,1920,1920,1440,0.35.5,4,avif,65,4:4:4,632019,76.25022727
+Public phone photos,tagaytay,1920,1920,1440,0.35.5,4,avif,70,4:4:4,766376,80.83036644
+Public phone photos,tagaytay,2560,2560,1920,0.35.5,4,webp,80,4:2:0,1333894,74.89275678
+Public phone photos,tagaytay,2560,2560,1920,0.35.5,4,avif,50,4:4:4,636737,62.16868236
+Public phone photos,tagaytay,2560,2560,1920,0.35.5,4,avif,55,4:4:4,756519,67.86799047
+Public phone photos,tagaytay,2560,2560,1920,0.35.5,4,avif,60,4:4:4,927255,73.80511767
+Public phone photos,tagaytay,2560,2560,1920,0.35.5,4,avif,65,4:4:4,1044660,76.86310204
+Public phone photos,tagaytay,2560,2560,1920,0.35.5,4,avif,70,4:4:4,1266492,81.0832904
+Public phone photos,library,640,640,480,0.35.5,4,webp,80,4:2:0,43516,74.79418271
+Public phone photos,library,640,640,480,0.35.5,4,avif,50,4:4:4,21169,67.02639112
+Public phone photos,library,640,640,480,0.35.5,4,avif,55,4:4:4,26617,71.14475731
+Public phone photos,library,640,640,480,0.35.5,4,avif,60,4:4:4,33583,75.51029846
+Public phone photos,library,640,640,480,0.35.5,4,avif,65,4:4:4,38400,77.87300965
+Public phone photos,library,640,640,480,0.35.5,4,avif,70,4:4:4,49056,81.828005
+Public phone photos,library,1280,1280,960,0.35.5,4,webp,80,4:2:0,214158,72.89937578
+Public phone photos,library,1280,1280,960,0.35.5,4,avif,50,4:4:4,93885,60.20551147
+Public phone photos,library,1280,1280,960,0.35.5,4,avif,55,4:4:4,120319,66.24542733
+Public phone photos,library,1280,1280,960,0.35.5,4,avif,60,4:4:4,155282,72.40994135
+Public phone photos,library,1280,1280,960,0.35.5,4,avif,65,4:4:4,176170,74.9990917
+Public phone photos,library,1280,1280,960,0.35.5,4,avif,70,4:4:4,222832,79.65007852
+Public phone photos,library,1920,1920,1440,0.35.5,4,webp,80,4:2:0,531376,69.52205319
+Public phone photos,library,1920,1920,1440,0.35.5,4,avif,50,4:4:4,241864,57.72575277
+Public phone photos,library,1920,1920,1440,0.35.5,4,avif,55,4:4:4,302999,64.48889047
+Public phone photos,library,1920,1920,1440,0.35.5,4,avif,60,4:4:4,389432,71.5035978
+Public phone photos,library,1920,1920,1440,0.35.5,4,avif,65,4:4:4,441533,74.70832311
+Public phone photos,library,1920,1920,1440,0.35.5,4,avif,70,4:4:4,545840,79.14104879
+Public phone photos,library,2560,2560,1920,0.35.5,4,webp,80,4:2:0,918372,72.32735483
+Public phone photos,library,2560,2560,1920,0.35.5,4,avif,50,4:4:4,433720,58.27214987
+Public phone photos,library,2560,2560,1920,0.35.5,4,avif,55,4:4:4,535616,64.88895065
+Public phone photos,library,2560,2560,1920,0.35.5,4,avif,60,4:4:4,677594,71.89956833
+Public phone photos,library,2560,2560,1920,0.35.5,4,avif,65,4:4:4,763525,74.93545594
+Public phone photos,library,2560,2560,1920,0.35.5,4,avif,70,4:4:4,935447,79.12348531
+Public phone photos,moon,640,640,482,0.35.5,4,webp,80,4:2:0,91834,77.40747969
+Public phone photos,moon,640,640,482,0.35.5,4,avif,50,4:4:4,45315,62.13779458
+Public phone photos,moon,640,640,482,0.35.5,4,avif,55,4:4:4,53512,66.4594302
+Public phone photos,moon,640,640,482,0.35.5,4,avif,60,4:4:4,64910,72.36035648
+Public phone photos,moon,640,640,482,0.35.5,4,avif,65,4:4:4,73452,75.38179076
+Public phone photos,moon,640,640,482,0.35.5,4,avif,70,4:4:4,88855,79.93915464
+Public phone photos,moon,1280,1280,964,0.35.5,4,webp,80,4:2:0,314830,77.8803871
+Public phone photos,moon,1280,1280,964,0.35.5,4,avif,50,4:4:4,154707,65.46460115
+Public phone photos,moon,1280,1280,964,0.35.5,4,avif,55,4:4:4,180948,69.99829299
+Public phone photos,moon,1280,1280,964,0.35.5,4,avif,60,4:4:4,219043,75.2771812
+Public phone photos,moon,1280,1280,964,0.35.5,4,avif,65,4:4:4,245717,78.34312739
+Public phone photos,moon,1280,1280,964,0.35.5,4,avif,70,4:4:4,296922,82.20014091
+Public phone photos,moon,1920,1920,1446,0.35.5,4,webp,80,4:2:0,590302,78.59423501
+Public phone photos,moon,1920,1920,1446,0.35.5,4,avif,50,4:4:4,283776,68.38238508
+Public phone photos,moon,1920,1920,1446,0.35.5,4,avif,55,4:4:4,329191,72.36971459
+Public phone photos,moon,1920,1920,1446,0.35.5,4,avif,60,4:4:4,396151,77.07606743
+Public phone photos,moon,1920,1920,1446,0.35.5,4,avif,65,4:4:4,443383,79.46694657
+Public phone photos,moon,1920,1920,1446,0.35.5,4,avif,70,4:4:4,537467,82.89030479
+Public phone photos,moon,2560,2560,1928,0.35.5,4,webp,80,4:2:0,854814,78.53430463
+Public phone photos,moon,2560,2560,1928,0.35.5,4,avif,50,4:4:4,404119,70.37518992
+Public phone photos,moon,2560,2560,1928,0.35.5,4,avif,55,4:4:4,468271,73.78082421
+Public phone photos,moon,2560,2560,1928,0.35.5,4,avif,60,4:4:4,562980,77.98073161
+Public phone photos,moon,2560,2560,1928,0.35.5,4,avif,65,4:4:4,630566,80.10755882
+Public phone photos,moon,2560,2560,1928,0.35.5,4,avif,70,4:4:4,767544,83.25275912
+Public phone photos,train,640,640,480,0.35.5,4,webp,80,4:2:0,30656,74.43478632
+Public phone photos,train,640,640,480,0.35.5,4,avif,50,4:4:4,17071,71.29756977
+Public phone photos,train,640,640,480,0.35.5,4,avif,55,4:4:4,20102,74.97714048
+Public phone photos,train,640,640,480,0.35.5,4,avif,60,4:4:4,24230,78.42929271
+Public phone photos,train,640,640,480,0.35.5,4,avif,65,4:4:4,27028,80.19590248
+Public phone photos,train,640,640,480,0.35.5,4,avif,70,4:4:4,32197,82.8962382
+Public phone photos,train,1280,1280,960,0.35.5,4,webp,80,4:2:0,100562,69.47920261
+Public phone photos,train,1280,1280,960,0.35.5,4,avif,50,4:4:4,49350,67.55499686
+Public phone photos,train,1280,1280,960,0.35.5,4,avif,55,4:4:4,59331,71.32859097
+Public phone photos,train,1280,1280,960,0.35.5,4,avif,60,4:4:4,74092,76.08183192
+Public phone photos,train,1280,1280,960,0.35.5,4,avif,65,4:4:4,83123,78.03397945
+Public phone photos,train,1280,1280,960,0.35.5,4,avif,70,4:4:4,101893,81.16467986
+Public phone photos,train,1920,1920,1440,0.35.5,4,webp,80,4:2:0,208574,63.99899399
+Public phone photos,train,1920,1920,1440,0.35.5,4,avif,50,4:4:4,98413,65.77106862
+Public phone photos,train,1920,1920,1440,0.35.5,4,avif,55,4:4:4,121518,70.43114371
+Public phone photos,train,1920,1920,1440,0.35.5,4,avif,60,4:4:4,151659,75.02221142
+Public phone photos,train,1920,1920,1440,0.35.5,4,avif,65,4:4:4,170801,77.15891508
+Public phone photos,train,1920,1920,1440,0.35.5,4,avif,70,4:4:4,213098,80.49336166
+Public phone photos,train,2560,2560,1920,0.35.5,4,webp,80,4:2:0,322324,67.934612
+Public phone photos,train,2560,2560,1920,0.35.5,4,avif,50,4:4:4,158389,66.24753904
+Public phone photos,train,2560,2560,1920,0.35.5,4,avif,55,4:4:4,196152,70.92818484
+Public phone photos,train,2560,2560,1920,0.35.5,4,avif,60,4:4:4,246088,75.35828032
+Public phone photos,train,2560,2560,1920,0.35.5,4,avif,65,4:4:4,276743,77.15240148
+Public phone photos,train,2560,2560,1920,0.35.5,4,avif,70,4:4:4,345714,79.86294099
+Site pictures,avatar,255,255,300,0.35.5,4,webp,80,4:2:0,5932,78.26903367
+Site pictures,avatar,255,255,300,0.35.5,4,avif,50,4:4:4,4189,75.84889433
+Site pictures,avatar,255,255,300,0.35.5,4,avif,55,4:4:4,4858,77.9942523
+Site pictures,avatar,255,255,300,0.35.5,4,avif,60,4:4:4,5936,81.59513268
+Site pictures,avatar,255,255,300,0.35.5,4,avif,65,4:4:4,6496,82.57105923
+Site pictures,avatar,255,255,300,0.35.5,4,avif,70,4:4:4,7897,85.00844868
+Site pictures,green_Landing,640,640,854,0.35.5,4,webp,80,4:2:0,115886,77.96480219
+Site pictures,green_Landing,640,640,854,0.35.5,4,avif,50,4:4:4,59220,64.81239151
+Site pictures,green_Landing,640,640,854,0.35.5,4,avif,55,4:4:4,70879,70.17821485
+Site pictures,green_Landing,640,640,854,0.35.5,4,avif,60,4:4:4,88831,76.61946507
+Site pictures,green_Landing,640,640,854,0.35.5,4,avif,65,4:4:4,100196,79.47935602
+Site pictures,green_Landing,640,640,854,0.35.5,4,avif,70,4:4:4,120222,82.88500654
+Site pictures,green_Landing,800,800,1067,0.35.5,4,webp,80,4:2:0,188498,77.88307684
+Site pictures,green_Landing,800,800,1067,0.35.5,4,avif,50,4:4:4,94946,64.26611136
+Site pictures,green_Landing,800,800,1067,0.35.5,4,avif,55,4:4:4,113071,70.01088701
+Site pictures,green_Landing,800,800,1067,0.35.5,4,avif,60,4:4:4,140569,76.06222152
+Site pictures,green_Landing,800,800,1067,0.35.5,4,avif,65,4:4:4,158504,79.11562653
+Site pictures,green_Landing,800,800,1067,0.35.5,4,avif,70,4:4:4,190182,82.77877115
+Author's own phone photos,phone_01,1280,1280,720,0.35.5,4,webp,80,4:2:0,40322,73.64968403
+Author's own phone photos,phone_01,1280,1280,720,0.35.5,4,avif,50,4:4:4,27239,75.46857537
+Author's own phone photos,phone_01,1280,1280,720,0.35.5,4,avif,55,4:4:4,31772,78.07257851
+Author's own phone photos,phone_01,1280,1280,720,0.35.5,4,avif,60,4:4:4,37421,80.60910963
+Author's own phone photos,phone_01,1280,1280,720,0.35.5,4,avif,65,4:4:4,41579,82.10412205
+Author's own phone photos,phone_01,1280,1280,720,0.35.5,4,avif,70,4:4:4,48855,84.23201988
+Author's own phone photos,phone_01,1920,1920,1080,0.35.5,4,webp,80,4:2:0,68232,73.48990477
+Author's own phone photos,phone_01,1920,1920,1080,0.35.5,4,avif,50,4:4:4,46021,76.21674441
+Author's own phone photos,phone_01,1920,1920,1080,0.35.5,4,avif,55,4:4:4,53497,78.4068299
+Author's own phone photos,phone_01,1920,1920,1080,0.35.5,4,avif,60,4:4:4,62579,80.76303208
+Author's own phone photos,phone_01,1920,1920,1080,0.35.5,4,avif,65,4:4:4,69142,82.04424446
+Author's own phone photos,phone_01,1920,1920,1080,0.35.5,4,avif,70,4:4:4,81106,84.18158488
+Author's own phone photos,phone_02,1280,1280,720,0.35.5,4,webp,80,4:2:0,180480,78.21436801
+Author's own phone photos,phone_02,1280,1280,720,0.35.5,4,avif,50,4:4:4,83730,67.10360546
+Author's own phone photos,phone_02,1280,1280,720,0.35.5,4,avif,55,4:4:4,99165,71.6983923
+Author's own phone photos,phone_02,1280,1280,720,0.35.5,4,avif,60,4:4:4,121425,76.4432196
+Author's own phone photos,phone_02,1280,1280,720,0.35.5,4,avif,65,4:4:4,137813,79.13860032
+Author's own phone photos,phone_02,1280,1280,720,0.35.5,4,avif,70,4:4:4,169285,82.80562622
+Author's own phone photos,phone_02,1920,1920,1079,0.35.5,4,webp,80,4:2:0,311672,76.20986955
+Author's own phone photos,phone_02,1920,1920,1079,0.35.5,4,avif,50,4:4:4,147978,68.31194239
+Author's own phone photos,phone_02,1920,1920,1079,0.35.5,4,avif,55,4:4:4,177053,72.38120704
+Author's own phone photos,phone_02,1920,1920,1079,0.35.5,4,avif,60,4:4:4,218879,76.99217674
+Author's own phone photos,phone_02,1920,1920,1079,0.35.5,4,avif,65,4:4:4,249797,79.49733284
+Author's own phone photos,phone_02,1920,1920,1079,0.35.5,4,avif,70,4:4:4,308382,82.64576721
+Author's own phone photos,phone_03,1280,1280,2776,0.35.5,4,webp,80,4:2:0,328698,68.20254222
+Author's own phone photos,phone_03,1280,1280,2776,0.35.5,4,avif,50,4:4:4,149133,61.06531978
+Author's own phone photos,phone_03,1280,1280,2776,0.35.5,4,avif,55,4:4:4,194007,64.94206447
+Author's own phone photos,phone_03,1280,1280,2776,0.35.5,4,avif,60,4:4:4,245733,68.26594109
+Author's own phone photos,phone_03,1280,1280,2776,0.35.5,4,avif,65,4:4:4,323519,71.99083686
+Author's own phone photos,phone_03,1280,1280,2776,0.35.5,4,avif,70,4:4:4,443709,76.02697497
+Author's own phone photos,phone_03,1920,1564,3392,0.35.5,4,webp,80,4:2:0,648090,67.34384171
+Author's own phone photos,phone_03,1920,1564,3392,0.35.5,4,avif,50,4:4:4,223951,56.15943451
+Author's own phone photos,phone_03,1920,1564,3392,0.35.5,4,avif,55,4:4:4,309360,60.33853129
+Author's own phone photos,phone_03,1920,1564,3392,0.35.5,4,avif,60,4:4:4,482613,66.65841033
+Author's own phone photos,phone_03,1920,1564,3392,0.35.5,4,avif,65,4:4:4,565994,69.2115606
+Author's own phone photos,phone_03,1920,1564,3392,0.35.5,4,avif,70,4:4:4,788468,73.99319154
+Author's own phone photos,phone_04,1280,1280,1280,0.35.5,4,webp,80,4:2:0,80552,69.80414315
+Author's own phone photos,phone_04,1280,1280,1280,0.35.5,4,avif,50,4:4:4,40555,66.85481038
+Author's own phone photos,phone_04,1280,1280,1280,0.35.5,4,avif,55,4:4:4,52853,70.9249817
+Author's own phone photos,phone_04,1280,1280,1280,0.35.5,4,avif,60,4:4:4,67459,74.55378127
+Author's own phone photos,phone_04,1280,1280,1280,0.35.5,4,avif,65,4:4:4,77414,76.33654253
+Author's own phone photos,phone_04,1280,1280,1280,0.35.5,4,avif,70,4:4:4,99281,79.33858316
+Author's own phone photos,phone_04,1920,1920,1920,0.35.5,4,webp,80,4:2:0,172958,69.39045509
+Author's own phone photos,phone_04,1920,1920,1920,0.35.5,4,avif,50,4:4:4,90894,66.25513165
+Author's own phone photos,phone_04,1920,1920,1920,0.35.5,4,avif,55,4:4:4,117646,70.52893491
+Author's own phone photos,phone_04,1920,1920,1920,0.35.5,4,avif,60,4:4:4,148531,74.14255331
+Author's own phone photos,phone_04,1920,1920,1920,0.35.5,4,avif,65,4:4:4,170214,76.32588403
+Author's own phone photos,phone_04,1920,1920,1920,0.35.5,4,avif,70,4:4:4,216231,79.28174435
+Author's own phone photos,phone_05,1280,1280,1280,0.35.5,4,webp,80,4:2:0,54606,72.80395101
+Author's own phone photos,phone_05,1280,1280,1280,0.35.5,4,avif,50,4:4:4,37103,73.91686565
+Author's own phone photos,phone_05,1280,1280,1280,0.35.5,4,avif,55,4:4:4,44207,76.5935313
+Author's own phone photos,phone_05,1280,1280,1280,0.35.5,4,avif,60,4:4:4,53334,79.16468621
+Author's own phone photos,phone_05,1280,1280,1280,0.35.5,4,avif,65,4:4:4,59391,80.38401994
+Author's own phone photos,phone_05,1280,1280,1280,0.35.5,4,avif,70,4:4:4,72235,82.45130465
+Author's own phone photos,phone_05,1920,1920,1920,0.35.5,4,webp,80,4:2:0,94502,72.32053905
+Author's own phone photos,phone_05,1920,1920,1920,0.35.5,4,avif,50,4:4:4,64516,74.18352937
+Author's own phone photos,phone_05,1920,1920,1920,0.35.5,4,avif,55,4:4:4,76404,76.61298164
+Author's own phone photos,phone_05,1920,1920,1920,0.35.5,4,avif,60,4:4:4,91917,79.12219194
+Author's own phone photos,phone_05,1920,1920,1920,0.35.5,4,avif,65,4:4:4,102478,80.45249436
+Author's own phone photos,phone_05,1920,1920,1920,0.35.5,4,avif,70,4:4:4,123842,82.38363884
+Author's own phone photos,phone_06,1280,1280,1280,0.35.5,4,webp,80,4:2:0,298856,75.61564057
+Author's own phone photos,phone_06,1280,1280,1280,0.35.5,4,avif,50,4:4:4,145192,64.59989545
+Author's own phone photos,phone_06,1280,1280,1280,0.35.5,4,avif,55,4:4:4,177721,69.42257572
+Author's own phone photos,phone_06,1280,1280,1280,0.35.5,4,avif,60,4:4:4,225857,74.639711
+Author's own phone photos,phone_06,1280,1280,1280,0.35.5,4,avif,65,4:4:4,256281,77.20622229
+Author's own phone photos,phone_06,1280,1280,1280,0.35.5,4,avif,70,4:4:4,318440,80.90466562
+Author's own phone photos,phone_06,1920,1920,1920,0.35.5,4,webp,80,4:2:0,618304,74.4904276
+Author's own phone photos,phone_06,1920,1920,1920,0.35.5,4,avif,50,4:4:4,295021,64.15404871
+Author's own phone photos,phone_06,1920,1920,1920,0.35.5,4,avif,55,4:4:4,364961,68.72008002
+Author's own phone photos,phone_06,1920,1920,1920,0.35.5,4,avif,60,4:4:4,464170,73.64616785
+Author's own phone photos,phone_06,1920,1920,1920,0.35.5,4,avif,65,4:4:4,528945,75.93196469
+Author's own phone photos,phone_06,1920,1920,1920,0.35.5,4,avif,70,4:4:4,667258,79.7123587
+Author's own phone photos,phone_07,1280,1280,720,0.35.5,4,webp,80,4:2:0,175180,76.30989335
+Author's own phone photos,phone_07,1280,1280,720,0.35.5,4,avif,50,4:4:4,84996,66.04151912
+Author's own phone photos,phone_07,1280,1280,720,0.35.5,4,avif,55,4:4:4,103773,70.76554506
+Author's own phone photos,phone_07,1280,1280,720,0.35.5,4,avif,60,4:4:4,132374,75.95870178
+Author's own phone photos,phone_07,1280,1280,720,0.35.5,4,avif,65,4:4:4,151159,78.57093982
+Author's own phone photos,phone_07,1280,1280,720,0.35.5,4,avif,70,4:4:4,186184,82.17648819
+Author's own phone photos,phone_07,1920,1920,1080,0.35.5,4,webp,80,4:2:0,354494,75.89602039
+Author's own phone photos,phone_07,1920,1920,1080,0.35.5,4,avif,50,4:4:4,175820,65.3632156
+Author's own phone photos,phone_07,1920,1920,1080,0.35.5,4,avif,55,4:4:4,216884,70.07743818
+Author's own phone photos,phone_07,1920,1920,1080,0.35.5,4,avif,60,4:4:4,278695,75.22950643
+Author's own phone photos,phone_07,1920,1920,1080,0.35.5,4,avif,65,4:4:4,316283,77.50683404
+Author's own phone photos,phone_07,1920,1920,1080,0.35.5,4,avif,70,4:4:4,393857,81.1767027
+Author's own phone photos,phone_08,1280,1280,2276,0.35.5,4,webp,80,4:2:0,137544,69.38336058
+Author's own phone photos,phone_08,1280,1280,2276,0.35.5,4,avif,50,4:4:4,70768,68.25797621
+Author's own phone photos,phone_08,1280,1280,2276,0.35.5,4,avif,55,4:4:4,86744,71.51029272
+Author's own phone photos,phone_08,1280,1280,2276,0.35.5,4,avif,60,4:4:4,107903,74.84915186
+Author's own phone photos,phone_08,1280,1280,2276,0.35.5,4,avif,65,4:4:4,125684,77.01046938
+Author's own phone photos,phone_08,1280,1280,2276,0.35.5,4,avif,70,4:4:4,163775,79.97871089
+Author's own phone photos,phone_08,1920,1908,3392,0.35.5,4,webp,80,4:2:0,249296,68.07934624
+Author's own phone photos,phone_08,1920,1908,3392,0.35.5,4,avif,50,4:4:4,129614,67.72150065
+Author's own phone photos,phone_08,1920,1908,3392,0.35.5,4,avif,55,4:4:4,155676,71.06557901
+Author's own phone photos,phone_08,1920,1908,3392,0.35.5,4,avif,60,4:4:4,189786,74.04035574
+Author's own phone photos,phone_08,1920,1908,3392,0.35.5,4,avif,65,4:4:4,221016,76.03748738
+Author's own phone photos,phone_08,1920,1908,3392,0.35.5,4,avif,70,4:4:4,289564,79.08504657
+Author's own phone photos,phone_09,1280,1280,2276,0.35.5,4,webp,80,4:2:0,306226,70.07763046
+Author's own phone photos,phone_09,1280,1280,2276,0.35.5,4,avif,50,4:4:4,164899,63.66341491
+Author's own phone photos,phone_09,1280,1280,2276,0.35.5,4,avif,55,4:4:4,207926,68.31424796
+Author's own phone photos,phone_09,1280,1280,2276,0.35.5,4,avif,60,4:4:4,263328,72.73433066
+Author's own phone photos,phone_09,1280,1280,2276,0.35.5,4,avif,65,4:4:4,302457,74.97673843
+Author's own phone photos,phone_09,1280,1280,2276,0.35.5,4,avif,70,4:4:4,394744,78.53743057
+Author's own phone photos,phone_09,1920,1908,3392,0.35.5,4,webp,80,4:2:0,869224,69.86464233
+Author's own phone photos,phone_09,1920,1908,3392,0.35.5,4,avif,50,4:4:4,346649,58.7068338
+Author's own phone photos,phone_09,1920,1908,3392,0.35.5,4,avif,55,4:4:4,483163,64.00483574
+Author's own phone photos,phone_09,1920,1908,3392,0.35.5,4,avif,60,4:4:4,640097,68.84023712
+Author's own phone photos,phone_09,1920,1908,3392,0.35.5,4,avif,65,4:4:4,746048,71.33273485
+Author's own phone photos,phone_09,1920,1908,3392,0.35.5,4,avif,70,4:4:4,1021983,76.02898501
+Author's own phone photos,phone_10,1280,1280,2276,0.35.5,4,webp,80,4:2:0,109174,67.56071371
+Author's own phone photos,phone_10,1280,1280,2276,0.35.5,4,avif,50,4:4:4,57160,64.80813308
+Author's own phone photos,phone_10,1280,1280,2276,0.35.5,4,avif,55,4:4:4,72911,67.21173794
+Author's own phone photos,phone_10,1280,1280,2276,0.35.5,4,avif,60,4:4:4,95646,69.8812592
+Author's own phone photos,phone_10,1280,1280,2276,0.35.5,4,avif,65,4:4:4,117360,71.8305426
+Author's own phone photos,phone_10,1280,1280,2276,0.35.5,4,avif,70,4:4:4,175901,75.17027876
+Author's own phone photos,phone_10,1920,1908,3392,0.35.5,4,webp,80,4:2:0,521292,65.78977561
+Author's own phone photos,phone_10,1920,1908,3392,0.35.5,4,avif,50,4:4:4,128990,55.14390434
+Author's own phone photos,phone_10,1920,1908,3392,0.35.5,4,avif,55,4:4:4,221504,60.27578573
+Author's own phone photos,phone_10,1920,1908,3392,0.35.5,4,avif,60,4:4:4,359886,65.46809866
+Author's own phone photos,phone_10,1920,1908,3392,0.35.5,4,avif,65,4:4:4,475640,68.55194474
+Author's own phone photos,phone_10,1920,1908,3392,0.35.5,4,avif,70,4:4:4,709560,73.09132318
+Author's own phone photos,phone_11,1280,1280,2276,0.35.5,4,webp,80,4:2:0,80588,69.57284884
+Author's own phone photos,phone_11,1280,1280,2276,0.35.5,4,avif,50,4:4:4,49777,68.71131343
+Author's own phone photos,phone_11,1280,1280,2276,0.35.5,4,avif,55,4:4:4,59090,70.29400458
+Author's own phone photos,phone_11,1280,1280,2276,0.35.5,4,avif,60,4:4:4,73317,72.10456754
+Author's own phone photos,phone_11,1280,1280,2276,0.35.5,4,avif,65,4:4:4,84837,73.24028353
+Author's own phone photos,phone_11,1280,1280,2276,0.35.5,4,avif,70,4:4:4,116125,75.14161876
+Author's own phone photos,phone_11,1920,1908,3392,0.35.5,4,webp,80,4:2:0,321608,65.76396746
+Author's own phone photos,phone_11,1920,1908,3392,0.35.5,4,avif,50,4:4:4,95813,59.69391526
+Author's own phone photos,phone_11,1920,1908,3392,0.35.5,4,avif,55,4:4:4,129992,62.06358699
+Author's own phone photos,phone_11,1920,1908,3392,0.35.5,4,avif,60,4:4:4,183865,64.3941915
+Author's own phone photos,phone_11,1920,1908,3392,0.35.5,4,avif,65,4:4:4,316110,68.73007537
+Author's own phone photos,phone_11,1920,1908,3392,0.35.5,4,avif,70,4:4:4,542837,73.54274316
+Author's own phone photos,phone_12,1280,1280,2276,0.35.5,4,webp,80,4:2:0,251930,71.79612264
+Author's own phone photos,phone_12,1280,1280,2276,0.35.5,4,avif,50,4:4:4,123951,66.33498033
+Author's own phone photos,phone_12,1280,1280,2276,0.35.5,4,avif,55,4:4:4,153292,69.23746716
+Author's own phone photos,phone_12,1280,1280,2276,0.35.5,4,avif,60,4:4:4,195933,72.44465265
+Author's own phone photos,phone_12,1280,1280,2276,0.35.5,4,avif,65,4:4:4,226912,74.0135919
+Author's own phone photos,phone_12,1280,1280,2276,0.35.5,4,avif,70,4:4:4,328580,77.83772205
+Author's own phone photos,phone_12,1920,1908,3392,0.35.5,4,webp,80,4:2:0,761242,69.60743065
+Author's own phone photos,phone_12,1920,1908,3392,0.35.5,4,avif,50,4:4:4,269606,59.32627315
+Author's own phone photos,phone_12,1920,1908,3392,0.35.5,4,avif,55,4:4:4,377318,63.08169169
+Author's own phone photos,phone_12,1920,1908,3392,0.35.5,4,avif,60,4:4:4,556067,68.21288664
+Author's own phone photos,phone_12,1920,1908,3392,0.35.5,4,avif,65,4:4:4,659329,70.62706119
+Author's own phone photos,phone_12,1920,1908,3392,0.35.5,4,avif,70,4:4:4,922303,75.00373391
+Author's own phone photos,phone_13,1280,1280,2276,0.35.5,4,webp,80,4:2:0,292622,73.36239325
+Author's own phone photos,phone_13,1280,1280,2276,0.35.5,4,avif,50,4:4:4,142813,67.14729276
+Author's own phone photos,phone_13,1280,1280,2276,0.35.5,4,avif,55,4:4:4,177459,70.39482285
+Author's own phone photos,phone_13,1280,1280,2276,0.35.5,4,avif,60,4:4:4,225030,73.60775508
+Author's own phone photos,phone_13,1280,1280,2276,0.35.5,4,avif,65,4:4:4,263264,75.41881998
+Author's own phone photos,phone_13,1280,1280,2276,0.35.5,4,avif,70,4:4:4,359991,78.90023448
+Author's own phone photos,phone_13,1920,1908,3392,0.35.5,4,webp,80,4:2:0,856990,71.35807707
+Author's own phone photos,phone_13,1920,1908,3392,0.35.5,4,avif,50,4:4:4,309431,60.44568547
+Author's own phone photos,phone_13,1920,1908,3392,0.35.5,4,avif,55,4:4:4,429661,64.63043506
+Author's own phone photos,phone_13,1920,1908,3392,0.35.5,4,avif,60,4:4:4,598318,69.05235368
+Author's own phone photos,phone_13,1920,1908,3392,0.35.5,4,avif,65,4:4:4,707525,71.5635939
+Author's own phone photos,phone_13,1920,1908,3392,0.35.5,4,avif,70,4:4:4,977696,75.94548839
+Author's own phone photos,phone_14,1280,1280,2276,0.35.5,4,webp,80,4:2:0,119150,66.94611057
+Author's own phone photos,phone_14,1280,1280,2276,0.35.5,4,avif,50,4:4:4,58759,63.7481889
+Author's own phone photos,phone_14,1280,1280,2276,0.35.5,4,avif,55,4:4:4,78091,66.47096704
+Author's own phone photos,phone_14,1280,1280,2276,0.35.5,4,avif,60,4:4:4,102062,69.23596404
+Author's own phone photos,phone_14,1280,1280,2276,0.35.5,4,avif,65,4:4:4,122853,70.81643631
+Author's own phone photos,phone_14,1280,1280,2276,0.35.5,4,avif,70,4:4:4,192806,74.43003773
+Author's own phone photos,phone_14,1920,1908,3392,0.35.5,4,webp,80,4:2:0,543628,63.63828414
+Author's own phone photos,phone_14,1920,1908,3392,0.35.5,4,avif,50,4:4:4,135577,53.51225617
+Author's own phone photos,phone_14,1920,1908,3392,0.35.5,4,avif,55,4:4:4,227753,58.24488666
+Author's own phone photos,phone_14,1920,1908,3392,0.35.5,4,avif,60,4:4:4,446050,65.60265413
+Author's own phone photos,phone_14,1920,1908,3392,0.35.5,4,avif,65,4:4:4,549975,68.33551519
+Author's own phone photos,phone_14,1920,1908,3392,0.35.5,4,avif,70,4:4:4,800193,72.98141447
+Author's own phone photos,phone_15,1280,1280,2276,0.35.5,4,webp,80,4:2:0,163578,69.9061534
+Author's own phone photos,phone_15,1280,1280,2276,0.35.5,4,avif,50,4:4:4,84079,66.716086
+Author's own phone photos,phone_15,1280,1280,2276,0.35.5,4,avif,55,4:4:4,106695,69.11948835
+Author's own phone photos,phone_15,1280,1280,2276,0.35.5,4,avif,60,4:4:4,137599,71.91343974
+Author's own phone photos,phone_15,1280,1280,2276,0.35.5,4,avif,65,4:4:4,161587,73.32529212
+Author's own phone photos,phone_15,1280,1280,2276,0.35.5,4,avif,70,4:4:4,228819,76.20856383
+Author's own phone photos,phone_15,1920,1908,3392,0.35.5,4,webp,80,4:2:0,632258,67.85844172
+Author's own phone photos,phone_15,1920,1908,3392,0.35.5,4,avif,50,4:4:4,194212,57.90376261
+Author's own phone photos,phone_15,1920,1908,3392,0.35.5,4,avif,55,4:4:4,288474,61.78645444
+Author's own phone photos,phone_15,1920,1908,3392,0.35.5,4,avif,60,4:4:4,471924,67.64185318
+Author's own phone photos,phone_15,1920,1908,3392,0.35.5,4,avif,65,4:4:4,569152,70.10497674
+Author's own phone photos,phone_15,1920,1908,3392,0.35.5,4,avif,70,4:4:4,821427,74.58466745
+Author's own phone photos,phone_16,1280,1280,1707,0.35.5,4,webp,80,4:2:0,394586,75.68358095
+Author's own phone photos,phone_16,1280,1280,1707,0.35.5,4,avif,50,4:4:4,191631,64.88745331
+Author's own phone photos,phone_16,1280,1280,1707,0.35.5,4,avif,55,4:4:4,227721,70.2129815
+Author's own phone photos,phone_16,1280,1280,1707,0.35.5,4,avif,60,4:4:4,279386,75.68935214
+Author's own phone photos,phone_16,1280,1280,1707,0.35.5,4,avif,65,4:4:4,315558,78.5469152
+Author's own phone photos,phone_16,1280,1280,1707,0.35.5,4,avif,70,4:4:4,380621,82.17674273
+Author's own phone photos,phone_16,1920,1536,2048,0.35.5,4,webp,80,4:2:0,497448,75.87051514
+Author's own phone photos,phone_16,1920,1536,2048,0.35.5,4,avif,50,4:4:4,257405,66.99625904
+Author's own phone photos,phone_16,1920,1536,2048,0.35.5,4,avif,55,4:4:4,312282,72.53487499
+Author's own phone photos,phone_16,1920,1536,2048,0.35.5,4,avif,60,4:4:4,388816,78.48426699
+Author's own phone photos,phone_16,1920,1536,2048,0.35.5,4,avif,65,4:4:4,430934,81.27265837
+Author's own phone photos,phone_16,1920,1536,2048,0.35.5,4,avif,70,4:4:4,492143,84.69740572
+Author's own phone photos,phone_17,1280,1280,591,0.35.5,4,webp,80,4:2:0,69150,75.4955423
+Author's own phone photos,phone_17,1280,1280,591,0.35.5,4,avif,50,4:4:4,41762,73.30728716
+Author's own phone photos,phone_17,1280,1280,591,0.35.5,4,avif,55,4:4:4,48217,75.23567582
+Author's own phone photos,phone_17,1280,1280,591,0.35.5,4,avif,60,4:4:4,56945,77.78162677
+Author's own phone photos,phone_17,1280,1280,591,0.35.5,4,avif,65,4:4:4,64008,79.2190909
+Author's own phone photos,phone_17,1280,1280,591,0.35.5,4,avif,70,4:4:4,76565,81.52076895
+Author's own phone photos,phone_17,1920,1920,887,0.35.5,4,webp,80,4:2:0,137220,72.69027712
+Author's own phone photos,phone_17,1920,1920,887,0.35.5,4,avif,50,4:4:4,82207,70.53635682
+Author's own phone photos,phone_17,1920,1920,887,0.35.5,4,avif,55,4:4:4,95549,72.36897885
+Author's own phone photos,phone_17,1920,1920,887,0.35.5,4,avif,60,4:4:4,115552,75.08854799
+Author's own phone photos,phone_17,1920,1920,887,0.35.5,4,avif,65,4:4:4,130834,76.62559487
+Author's own phone photos,phone_17,1920,1920,887,0.35.5,4,avif,70,4:4:4,162979,79.17535373

@@ -7,12 +7,13 @@ import { Study_Dir } from "./Results/Csv";
 
 const [step = "all", ...extra] = process.argv.slice(2);
 const Steps = ["all", "browser", "core", "widths", "timing", "site", "inventory", "charts", "crops", "smoke",
-  "phone-inputs", "phones", "phone-timing", "phone-charts", "phone-crop", "phone-sevenfold", "own-phones", "own-phone-crop"];
-const valid_Args = step === "inventory" || step === "own-phones" ? extra.length === 1
-  : extra.length === 0 || (extra.length === 1 && ((step === "phones" && extra[0] === "--resume")
+  "phone-inputs", "phones", "phone-timing", "phone-charts", "phone-crop", "phone-sevenfold", "own-phones", "own-phone-crop",
+  "avif-quality", "avif-quality-timing"];
+const valid_Args = ["inventory", "own-phones", "avif-quality-timing"].includes(step) ? extra.length === 1
+  : extra.length === 0 || (extra.length === 1 && ((["phones", "avif-quality"].includes(step) && extra[0] === "--resume")
     || (step === "phone-inputs" && extra[0] === "--download")));
 if (!Steps.includes(step) || !valid_Args) {
-  throw new Error(`Run bun Code/run_Study.ts with one of ${Steps.join(", ")}. The steps with arguments are inventory <dist>, own-phones <four positions>, phones --resume and phone-inputs --download.`);
+  throw new Error(`Run bun Code/run_Study.ts with one of ${Steps.join(", ")}. See Code/readme.md for accepted step arguments.`);
 }
 
 const generated = join(Study_Dir, "Generated");
@@ -48,6 +49,8 @@ if (step === "phone-charts") (await import("./Results/Phone_Charts")).build_Phon
 if (step === "phone-crop") await (await import("./Results/Phone_Crop")).build_Phone_Crop(paths);
 if (step === "own-phones") await (await import("./Measure/Own_Photos")).run_Own_Photos(paths, extra[0]);
 if (step === "own-phone-crop") await (await import("./Results/Phone_Crop")).build_Phone_Crop(paths, "own");
+if (step === "avif-quality") await (await import("./Measure/Avif_Quality")).run_Avif_Quality(paths, extra[0] === "--resume");
+if (step === "avif-quality-timing") await (await import("./Measure/Avif_Quality")).time_Avif_Quality(paths, extra[0]);
 if (step === "all" || step === "charts") await (await import("./Results/Charts")).build_Charts(paths);
 if (step === "crops") {
   const { read_Samples } = await import("./Results/Charts");

@@ -49,6 +49,11 @@ Formats are compared at the same visible quality, measured with a perceptual met
 4. How much time and peak memory does each Sharp version need to encode the native frames at default settings on the laptop?
 5. How do the defaults behave across the author's own phone photos at every fitting breakpoint, and what are the ratios at scores 75 and 85 on four complete native frames?
 
+## 7. Which AVIF quality matches the WebP fallback?
+
+1. On Sharp 0.35.5, which AVIF quality from 50, 55, 60, 65 and 70 matches WebP q80 in the median and in at least 80% of pairs? How large is the AVIF at that setting? Use four public phone photos at 640, 1280, 1920 and 2560 px, the three shipped site picture sizes, and the author's 17 photos at requested widths of 1280 and 1920 px. Record Astro's actual width when the source limits the resize.
+2. How much does that quality setting change the build time on the laptop? Compare five accepted runs at each setting on a 48 MP phone source rendered at 1920 px and the site landing photo at 800 px.
+
 ## Every figure comes with
 
 - The machine: CPU, cores, RAM, OS, and the version of every tool and library.
