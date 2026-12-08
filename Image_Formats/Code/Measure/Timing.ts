@@ -55,6 +55,7 @@ function work_Ms(run: Run, phase: string, encoder: string) {
 type Timing_Group = {
   phase: string; scenario: string; ref: Reference; profile: Profile_Id; command: string[];
   quality?: number; score?: number; target?: number; source: string; output?: string; bytes?: number;
+  require_Completion?: boolean;
 };
 
 async function time_Group(log: Csv_Log, group: Timing_Group) {
@@ -80,6 +81,7 @@ async function time_Group(log: Csv_Log, group: Timing_Group) {
   for (let index = 0; index < Repetitions; index++) {
     const run = run_Command(command, true);
     if (run.oom) {
+      if (group.require_Completion) require_Success(run, command);
       for (const [previous, good] of runs.entries()) await record(good, previous + 1, "aborted_oom");
       await record(run, index + 1, "oom");
       return;
@@ -96,6 +98,7 @@ async function time_Group(log: Csv_Log, group: Timing_Group) {
     }
     const run = index < runs.length ? runs[index] : run_Command(command, true);
     if (run.oom) {
+      if (group.require_Completion) require_Success(run, command);
       await record(run, index + 1, "oom");
       return;
     }
@@ -108,7 +111,7 @@ async function time_Group(log: Csv_Log, group: Timing_Group) {
 }
 
 export async function time_Encode(log: Csv_Log, output_Dir: string, ref: Reference, profile: Profile_Id, scenario: string,
-  config: { quality?: number; score?: number; target?: number; source?: string } = {},
+  config: { quality?: number; score?: number; target?: number; source?: string; require_Completion?: boolean } = {},
 ) {
   await mkdir(output_Dir, { recursive: true });
   const output = join(output_Dir, `${ref.id}-${ref.width}-${profile}.${Profiles[profile].format}`);

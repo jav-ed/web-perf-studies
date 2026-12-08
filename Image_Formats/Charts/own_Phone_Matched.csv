@@ -1,0 +1,5 @@
+set,sharp_version,width,target_score,photos,matched_photos,min_webp_bytes_over_avif,median_webp_bytes_over_avif,max_webp_bytes_over_avif,median_avif_bytes,median_webp_bytes
+Author's own phone photos,0.33.5,native,75,4,4,1.0572729610954026,1.539774754029863,2.159130525124961,689496.5,800766.5
+Author's own phone photos,0.33.5,native,85,4,4,0.9510242073518624,1.2968499327797618,3.4893294143151716,1241335,1477225.5
+Author's own phone photos,0.35.5,native,75,4,4,1.1788180169949,1.5921420818730119,2.028116630341672,627222,800766.5
+Author's own phone photos,0.35.5,native,85,4,4,1.0781764399537095,1.3084826763535946,3.6024432519089533,1206445.5,1477225.5

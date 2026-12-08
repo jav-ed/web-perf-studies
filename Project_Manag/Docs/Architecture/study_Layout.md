@@ -12,11 +12,11 @@ A study is a top-level folder named after its subject in improved_Camel_Snake (`
 ├── Code/               # the scripts that produce every figure; one entry point to run the whole study
 ├── Images/             # inputs (or the study's own kind of input), each with its source and licence in Images/licences.md
 ├── Data/               # raw results as CSV, committed: they are the evidence
-├── Charts/             # chart-ready data (CSV or JSON) and the crops shown side by side
+├── Charts/             # chart images, chart-ready data (CSV or JSON) and side-by-side crops
 └── Generated/          # encoded outputs and other files a script rebuilds; gitignored
 ```
 
 - **Committed:** the questions, the report, the scripts, the inputs a script cannot rebuild, the raw CSV and the chart data. A reader can check every figure and rerun it.
 - **Not committed:** anything a script rebuilds (`Generated/`), which keeps a public repository light. An input that a script generates (gradients, text, flat colour) is rebuilt, not committed.
 - **Licences:** the repository is public, so every input image names its source and licence. Allowed: our own images and screenshots, images generated in code, and CC0 or public-domain photos.
-- **Where it runs:** on g12, in the clone listed in [Internal repo paths](../Setup/internal_Repo_Paths.md). The results come back to javPc as a patch and are committed there.
+- **Where it runs.** Each study names the machine and memory limit for each round in `machine.md`. The image study started on g12 and used the author's laptop for the full phone frames. [Related checkouts](../Setup/internal_Repo_Paths.md)

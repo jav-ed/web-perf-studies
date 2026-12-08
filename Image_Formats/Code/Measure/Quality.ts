@@ -14,6 +14,10 @@ export type Sample = {
 const Seed_Qualities = [7, 25, 45, 65, 80, 92, 99];
 const Wide_Qualities = [35, 65, 85, 97];
 
+function sample_Tag(image: string, width: number, profile: Profile_Id, quality?: number) {
+  return `${image}-${width}-${profile}-${quality ?? "auto"}`;
+}
+
 export async function decode_Pixels(input: string, format: Format, output: string) {
   if (format === "avif") {
     run_Checked(["avifdec", "-c", "dav1d", "-j", String(Threads), "-d", "8", "--png-compress", "1", input, output]);
@@ -70,10 +74,17 @@ export class Quality_Log {
   private readonly dir: string;
   private readonly log: Csv_Log;
   private readonly samples = new Map<string, Sample>();
+  private readonly scores: Map<string, { path: string; scored: Awaited<ReturnType<typeof score_Encoded>> }> | undefined;
 
-  constructor(dir: string, log: Csv_Log) {
+  constructor(dir: string, log: Csv_Log, reuse_Identical_Scores = false, previous: Sample[] = []) {
     this.dir = dir;
     this.log = log;
+    this.scores = reuse_Identical_Scores ? new Map() : undefined;
+    for (const sample of previous) {
+      const tag = sample_Tag(sample.image, sample.width, sample.profile, sample.quality);
+      if (this.samples.has(tag)) throw new Error(`Duplicate scored encode ${tag} in the checkpoint. Check the source log.`);
+      this.samples.set(tag, sample);
+    }
   }
 
   async sample(ref: Reference, profile: Profile_Id, quality?: number, role = "curve", source?: string): Promise<Sample> {
@@ -81,7 +92,7 @@ export class Quality_Log {
     if (quality === undefined && !codec.lossless && !source) {
       throw new Error(`Give ${profile} a quality value or a source for the Sharp default replay.`);
     }
-    const tag = `${ref.id}-${ref.width}-${profile}-${quality ?? "auto"}`;
+    const tag = sample_Tag(ref.id, ref.width, profile, quality);
     const existing = this.samples.get(tag);
     if (existing) return existing;
     await mkdir(this.dir, { recursive: true });
@@ -89,7 +100,13 @@ export class Quality_Log {
     const command = encoder_Command(profile, ref, path, quality, source);
     const run = run_Command(command);
     if (!run.oom) require_Success(run, command);
-    const scored = run.oom ? undefined : await score_Encoded(ref, path, codec.format, codec.lossless);
+    // Both Sharp versions still encode. A byte-identical result against the same reference needs one metric run.
+    const identity = this.scores && !run.oom
+      ? JSON.stringify([ref.path, codec.format, codec.lossless, Bun.SHA256.hash(await Bun.file(path).bytes(), "hex")])
+      : undefined;
+    const reused = identity === undefined ? undefined : this.scores!.get(identity);
+    const scored = run.oom ? undefined : reused?.scored ?? await score_Encoded(ref, path, codec.format, codec.lossless);
+    if (identity !== undefined && !reused && scored && !scored.run.oom) this.scores!.set(identity, { path, scored });
     const status = run.oom ? "encoder_oom" : scored?.run.oom ? "metric_oom" : "ok";
     const bytes = run.oom ? undefined : (await stat(path)).size;
     if (bytes === 0) throw new Error(`Encoder ${codec.encoder} wrote an empty file for ${tag}.`);
@@ -101,7 +118,8 @@ export class Quality_Log {
       ...sample, path: show_Path(path), format: codec.format, encoder: codec.encoder, preset: codec.preset,
       lossless_mode: codec.lossless, effort: codec.effort, chroma: codec.chroma,
       source: show_Path(source ?? ref.path), command: show_Command(command),
-      ...load_Fields(run), ...score_Load(scored?.run),
+      ...load_Fields(run), ...score_Load(reused ? undefined : scored?.run),
+      ...(this.scores ? { score_reused_from: reused ? show_Path(reused.path) : "" } : {}),
     };
     this.log.add(row);
     this.samples.set(tag, sample);

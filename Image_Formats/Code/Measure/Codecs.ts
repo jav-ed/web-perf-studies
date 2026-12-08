@@ -76,6 +76,7 @@ export function encoder_Command(
   }
   if (codec.encoder === "cjpeg") {
     if (ref.alpha) throw new Error(`JPEG cannot encode the alpha channel in ${ref.id}.`);
+    if (!ref.rgb) throw new Error(`Missing PPM reference for cjpeg input ${ref.id}. Prepare the reference with its RGB copy.`);
     const optimize = profile === "jpeg_Optimize" ? ["-optimize"] : [];
     const sampling = profile === "jpeg_444" ? ["-sample", "1x1"] : [];
     return ["cjpeg", "-quality", q, ...optimize, ...sampling, "-outfile", output, ref.rgb];

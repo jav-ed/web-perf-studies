@@ -41,6 +41,14 @@ Formats are compared at the same visible quality, measured with a perceptual met
    - "AVIF came out about 7 times smaller than WebP" on the large images of our Astro sites.
    - "Lossless WebP beats lossy AVIF for screenshots", which rests on one measured screenshot.
 
+## 6. What do Astro's defaults ship for large phone photos?
+
+1. At every Jav_Web breakpoint the original can fill, and at its native width, how many bytes do AVIF and WebP use at Sharp's format defaults? How do their SSIMULACRA2 scores compare in Sharp 0.33.5 and 0.35.5? When does the WebP file reach seven times the AVIF size?
+2. With the full frame held constant, how large is each format at scores 75 and 85?
+3. How much of the default byte difference comes from the formats at equal quality, and how much comes from the different quality delivered by the defaults? How does that change as the same scene grows and across scenes with different light, texture and detail?
+4. How much time and peak memory does each Sharp version need to encode the native frames at default settings on the laptop?
+5. How do the defaults behave across the author's own phone photos at every fitting breakpoint, and what are the ratios at scores 75 and 85 on four complete native frames?
+
 ## Every figure comes with
 
 - The machine: CPU, cores, RAM, OS, and the version of every tool and library.

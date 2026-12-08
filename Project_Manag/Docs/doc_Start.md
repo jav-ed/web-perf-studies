@@ -2,7 +2,7 @@
 
 *This `doc_Start.md` is the docs entry point, structured so an agent can quickly decide what to read and what to skip. It opens with a short summary of the repo and key entry-point files, then routes to each topic area through labeled links. Open a linker only when the task calls for it; the labels are written to make that decision possible without clicking.*
 
-Web_Perf_Studies holds reproducible web-performance studies, public on GitHub as `jav-ed/web-perf-studies`, whose findings become posts on javedab.com (the Jav_Web repository). Each study is a top-level folder with its questions, its scripts, its raw results (CSV) and a findings report. The benchmarks run on the server g12, not on the development machine. The first study compares image formats (JPEG, PNG, WebP, AVIF, JPEG XL); compression, lazy loading and SVG optimization will inshallah follow as their own folders.
+Web_Perf_Studies holds reproducible web-performance studies, public on GitHub as `jav-ed/web-perf-studies`, whose findings become posts on javedab.com (the Jav_Web repository). Each study is a top-level folder with its questions, scripts, raw results (CSV) and a findings report. The first study compares image formats (JPEG, PNG, WebP, AVIF, JPEG XL). The first round ran on g12, and the full-frame phone photo round ran on the author's laptop. Compression, lazy loading and SVG optimization will inshallah follow as their own folders.
 
 Entry points:
 
@@ -16,10 +16,10 @@ Entry points:
 - [Descr](Descr/linker_Descr.md): what each study asks, starting with the image format questions. Read before planning or reporting a study.
 - [Brand](Brand/linker_Brand.md): the voice of the reports and the README: answer first, every claim with its evidence, where a result stops, no hype. Read before writing any text a person reads.
 - [Research](Research/linker_Research.md): quick lookups that support the studies, one file per question; empty so far.
-- [Setup](Setup/linker_Setup.md): the checkout paths on javPc and g12 (with the Codex worker target), external reference clones and the Scratch cleanup.
+- [Setup](Setup/linker_Setup.md): related checkouts, external reference clones and the Scratch cleanup.
 - [Open issues](../Live_Working/open_Issues.md): the studies running and planned.
 
 ## Repo References
 
-- [Internal repo paths](Setup/internal_Repo_Paths.md): first-party repo shortcut names and host-scoped checkout paths. Use this for repos the project owns or operates across machines.
+- [Related checkouts](Setup/internal_Repo_Paths.md): first-party repo shortcuts and what the study reads from each checkout.
 - [External reference repos](Setup/repos_List.md): third-party or external shallow clones that belong under the gitignored `/Repos/` folder. Use this for upstream source/docs clones used as references.

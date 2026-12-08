@@ -1,6 +1,6 @@
 # Choosing an image format for the web
 
-AVIF with a WebP fallback fits the photos in this study. At the same measured quality, AVIF was 11–25% smaller than WebP across three 1280 px photographs. For UI images that need exact pixels, the smallest lossless files in the tested UI, text, and flat-art samples were WebP. JPEG XL is already an option for some readers. Keep a fallback when you serve it. [Quality by image kind](Charts/quality_By_Kind.csv), [lossless graphics](Charts/lossless_UI.csv), [browser reach](Charts/browser_Reach.csv)
+AVIF with a WebP fallback fits the photos in this study. At the same measured quality, AVIF was **11–25% smaller** than WebP across three 1280 px photographs in the first round. At Sharp's defaults, the largest same-width WebP-to-AVIF ratios were **2.69×** for the public phone photos and **5.88×** for the author's own photos. WebP usually scored higher at those defaults. Lossless WebP gave the smallest files for exact-pixel graphics in this sample. Both machines were busy. Read time and peak memory as rough figures within the same machine and run. File sizes and SSIMULACRA2 scores stand as measured at fixed settings. [First-round photo sizes](Charts/quality_By_Kind.png), [public phone defaults](Charts/phone_Defaults.csv), [author's aggregate defaults](Charts/own_Phone_Defaults.csv), [lossless graphics](Charts/lossless_UI.png)
 
 ## 1. Which format do I ship today?
 
@@ -78,7 +78,7 @@ AVIF gave the smallest measured 85-point files for both UI samples and the flat 
 
 ### 3.2 What happens as width grows
 
-Assume the AVIF saving depends on the photograph and quality target. At score 85, the ratio of WebP bytes to AVIF bytes on the complete Lost Horse Valley frame was **1.34× at 640**, **1.44× at 2560**, and **1.32× at 3840 px**. The Grand Canyon held around **1.12–1.15×** across its widths. The Blue Marble went from **1.35× at 640** to **0.95× at 3200 px**, where its AVIF weighed **5.0% more than WebP**. At score 75, the ratios across the sweep were **1.07–1.44×**. [Width chart](Charts/width_Effect.csv), [raw width encodes](Data/width_Quality.csv), [width runner](Code/Corpus/Experiment.ts)
+Assume the AVIF saving depends on the photograph and quality target. At score 85, the ratio of WebP bytes to AVIF bytes on the complete Lost Horse Valley frame was **1.34× at 640**, **1.44× at 2560**, and **1.32× at 3840 px**. The Grand Canyon held around **1.12–1.15×** across its widths. The Blue Marble went from **1.35× at 640** to **0.95× at 3200 px**, where its AVIF weighed **5.0% more than WebP**. At score 75, the ratios across the sweep were **1.07–1.44×**. [Width chart](Charts/width_Effect.png), [chart data](Charts/width_Effect.csv), [raw width encodes](Data/width_Quality.csv), [width runner](Code/Corpus/Experiment.ts)
 
 The sweep uses **640 and 1280 px** to represent small and medium deliveries, **2560 and 3200 or 3840 px** to cover wide deliveries, and **6016 px** for Astro's ceiling. The 3 GiB cap guided the choice of a fixed 4:1 crop for the ceiling test. The complete Lost Horse Valley scene runs to 3840 px. The taller Grand Canyon and Blue Marble scenes run to 3200 px. On the crop at score 85, WebP was **1.20×** the size of AVIF at 640 px, **1.29×** at 2560 px, and **1.13×** at 6016 px. At the largest width, AVIF saved **11.2%** versus WebP and JPEG XL saved another **19.6%** versus AVIF. [Width chart](Charts/width_Effect.csv), [crop coordinates and breakpoints](Code/Corpus/Inputs.ts), [machine](machine.md)
 
@@ -107,7 +107,7 @@ Lossless WebP at `-z 9` was the smallest pixel-exact option on all four graphics
 
 ### 4.1 Encode time and peak memory
 
-At around score 85 on the 1280 px photo, baseline `cjpeg` encoded in **7.8 ms**, while AVIF and JPEG XL took a few hundred milliseconds. AVIF speed 8 cut the reference encoder's time by **42%** and the two files differed by less than **1%** in size. JPEG XL effort 4 cut time by **72%** and increased bytes by about **7%**. Each cell below shows the median of five accepted runs. RSS is the process's peak resident memory during a run. [Encode chart](Charts/encode_Cost.csv), [raw timings](Data/timings.csv), [timing input scores](Data/timing_Quality.csv), [timing script](Code/Measure/Timing.ts), [machine](machine.md)
+At around score 85 on the 1280 px photo, baseline `cjpeg` encoded in **7.8 ms**, while AVIF and JPEG XL took a few hundred milliseconds. AVIF speed 8 cut the reference encoder's time by **42%** and the two files differed by less than **1%** in size. JPEG XL effort 4 cut time by **72%** and increased bytes by about **7%**. Each cell below shows the median of five accepted runs. RSS is the process's peak resident memory during a run. [Encode time chart](Charts/encode_Cost.png), [encode memory chart](Charts/encode_Memory.png), [chart data](Charts/encode_Cost.csv), [raw timings](Data/timings.csv), [timing input scores](Data/timing_Quality.csv), [timing script](Code/Measure/Timing.ts), [machine](machine.md)
 
 | Tool and mode | Default ms / peak RSS MiB | Practical alternative ms / peak RSS MiB | Default / alternative KiB |
 |---|---:|---:|---:|
@@ -156,11 +156,99 @@ At the shipped AVIF scores, WebP would cost **16–19%** more bytes across the t
 
 ### 5.2 The two rules checked
 
-- **“AVIF came out about 7 times smaller than WebP.”** The observed site pairs are **1.61–1.63×** apart at shipped settings. At the shipped AVIF scores the estimates come to **1.16–1.19×**. The site has no picture candidate over 800 px. In the photo sweep, the largest matched WebP/AVIF ratio was **1.44×**, and the 6016 px crop gave **1.13×** at score 85. [Shipped pairs](Charts/site_Pairs.csv), [matched alternatives](Data/site_Alternatives.csv), [width chart](Charts/width_Effect.csv), [replay script](Code/Corpus/Site.ts)
+- **“AVIF came out about 7 times smaller than WebP.”** The observed site pairs are **1.61–1.63×** apart at shipped settings. At the shipped AVIF scores the estimates come to **1.16–1.19×**. The biggest deployed pair in the replay is 800 px. In the first photo sweep, the largest matched WebP/AVIF ratio was **1.44×**, and the 6016 px crop gave **1.13×** at score 85. Group 6 covers the full phone frames at Astro's defaults. [Shipped pairs](Charts/site_Pairs.csv), [matched alternatives](Data/site_Alternatives.csv), [width chart](Charts/width_Effect.csv), [replay script](Code/Corpus/Site.ts)
 - **“Lossless WebP beats lossy AVIF for screenshots.”** Use lossless WebP when exact text and line pixels matter. On the light UI, the exact WebP was **28.2 KiB** and the first tested AVIF that scored at least 90 was **42.4 KiB**. On the tall dark UI the exact WebP was **58.3 KiB**, while the AVIF at **93.24** was **49.7 KiB**. The original 2026-10-18 example reported lossless WebP at **133 KB**, AVIF quality 45 at **123 KB**, and AVIF quality 60 at **163 KB**. The original pixels and perceptual scores are unavailable here. The two measured UI fixtures and the flat-art and text cases give a wider check on the rule. [Lossless UI chart](Charts/lossless_UI.csv), [raw graphics measurements](Data/quality.csv), [graphics and settings](Code/Corpus/Experiment.ts)
+
+## 6. What do Astro's defaults ship for large phone photos?
+
+Four CC0 phone JPEGs cover daylight landscape, low light, lettering and fine texture, and an interior. Their originals range from **2,531,434 to 26,442,623 bytes**. Two are **8064 × 6048** and exceed 13 MB. Both Sharp versions start from the original JPEG, apply EXIF rotation and resize the full frame. Scores use the same oriented 8-bit sRGB reference at each width, made with Sharp 0.35.5 before AVIF or WebP compression. [Originals and EXIF](Images/licences.md#phone-originals), [input manifest](Code/Corpus/Phone_Inputs.ts), [measurement code](Code/Measure/Phones.ts)
+
+The sizes are for **quality 50, effort 4, 4:4:4 AVIF** and **quality 80, effort 4, 4:2:0 WebP**. Astro passes these defaults through when the image call and service configuration leave the options unset. The test uses every Jav_Web breakpoint up to the oriented source width and also tests the native width of each JPEG. [Astro 6.1.5 Sharp service](https://github.com/withastro/astro/blob/astro%406.1.5/packages/astro/src/assets/services/sharp.ts), [Astro 7.4.13 Sharp service](https://github.com/withastro/astro/blob/astro%407.4.13/packages/astro/src/assets/services/sharp.ts), [Sharp output options](https://sharp.pixelplumbing.com/api-output/), [Jav_Web breakpoint snapshot](Code/Corpus/Phone_Inputs.ts)
+
+Both rounds fix Sharp at four libvips workers. With that setting, a direct Astro 7.4.13 transform of Tagaytay at 640 × 480 matched both of the Sharp 0.35.5 benchmark files byte for byte. With this laptop's initial setting of one worker, the AVIF was **39,196 bytes** instead of **39,299 bytes**, and the WebP was **89,088 bytes** in both runs. [Astro verification](Data/phone_Astro_Check.csv), [Sharp job](Code/Measure/sharp_Job.ts), [machine](machine.md#laptop--full-frame-phone-photos)
+
+### 6.1 Astro's defaults on big photos
+
+Across **84 same-width default pairs**, WebP was **1.32–2.69×** the AVIF size. Sharp 0.33.5 reached **2.69×** on the 4032 px train interior at scores **67.58 WebP** and **61.38 AVIF**. Sharp 0.35.5 reached **2.28×** on the native 8064 px Tagaytay landscape at **74.61 WebP** and **68.44 AVIF**. Across the two 48 MP photos at the site's 6016 px ceiling, the ratios were **1.71–2.23×**. [Size ratio chart](Charts/phone_Defaults.png), [all default bytes and scores](Charts/phone_Defaults.csv), [raw scored encodes](Data/phone_Quality.csv)
+
+In Sharp 0.33.5, WebP scored **0.44–13.61 points** higher. In Sharp 0.35.5, the WebP lead reached **15.27 points** on the 640 px night frame. The two reversals were on the train at **1920** and **2048 px**, where AVIF led by **1.77** and **3.41 points** while also weighing about half as much. [Score difference chart](Charts/phone_Default_Scores.png), [default data](Charts/phone_Defaults.csv)
+
+| Native frame | Sharp | AVIF bytes | AVIF score | WebP bytes | WebP score | WebP bytes ÷ AVIF bytes |
+|---|---|---:|---:|---:|---:|---:|
+| Tagaytay, 8064 × 6048 | 0.33.5 | 4,532,670 | 70.36 | 8,188,352 | 74.61 | 1.81× |
+| Tagaytay, 8064 × 6048 | 0.35.5 | 3,584,323 | 68.44 | 8,188,352 | 74.61 | 2.28× |
+| State Library, 8064 × 6048 | 0.33.5 | 2,488,893 | 64.11 | 5,440,956 | 72.30 | 2.19× |
+| State Library, 8064 × 6048 | 0.35.5 | 2,610,876 | 66.57 | 5,440,956 | 72.30 | 2.08× |
+| Moon and trees, 4080 × 3072 | 0.33.5 | 803,093 | 74.72 | 1,484,862 | 78.63 | 1.85× |
+| Moon and trees, 4080 × 3072 | 0.35.5 | 667,571 | 71.34 | 1,484,862 | 78.63 | 2.22× |
+| Train, 4032 × 3024 | 0.33.5 | 244,891 | 61.38 | 657,920 | 67.58 | 2.69× |
+| Train, 4032 × 3024 | 0.35.5 | 329,353 | 66.24 | 657,920 | 67.58 | 2.00× |
+
+![Two 1:1 crops of the library sign compare AVIF and WebP at their defaults](Charts/crop_Phone_Defaults.png)
+
+In the 0.35.5 library crop, the stone beside the sign and the fine line beneath the arrow retain more texture in the WebP. The labels give the bytes and scores of the whole frames. [Crop coordinates](Charts/crop_Phone_Defaults.csv), [image source](Images/licences.md#phone-originals)
+
+### 6.2 The same photos at matched quality
+
+At native width on the two **48 MP** photos, the estimated WebP-to-AVIF ratios were **1.52–1.74× at score 75** and **1.40–1.51× at score 85**, counting both Sharp versions. On the 8064 px landscape in 0.35.5, the estimates were **4.81 MB AVIF / 8.37 MB WebP** at 75 and **9.66 MB AVIF / 14.54 MB WebP** at 85. [Matched quality chart](Charts/phone_Matched.png), [estimated bytes and measured brackets](Charts/phone_Matched.csv)
+
+The matching sweep uses 640 px, the common 3840 px rung, 6016 px where it fits, and each native width. It varies quality within each Sharp build and retains the other default codec options. As in the first round, estimated bytes at an exact score come from interpolating log bytes between measured values on the smallest-file curve. The chart keeps points unfilled if a format's tested range cannot bracket the target. [Matching method](Code/Measure/Quality.ts), [phone settings](Code/Measure/Phones.ts)
+
+Across those widths, the ratios were **1.08–1.74× at 75** and **1.20–1.64× at 85**, with AVIF smaller in all **55** bracketed comparisons. The WebP from Sharp 0.33.5 at 640 px on Tagaytay reached **83.82** at the highest sampled quality. [Matched quality chart](Charts/phone_Matched.png), [brackets and sizes](Charts/phone_Matched.csv)
+
+| Native frame | Score 75, Sharp 0.33.5 | Score 85, Sharp 0.33.5 | Score 75, Sharp 0.35.5 | Score 85, Sharp 0.35.5 |
+|---|---:|---:|---:|---:|
+| Tagaytay | 1.52× | 1.40× | 1.74× | 1.51× |
+| State Library | 1.66× | 1.49× | 1.69× | 1.47× |
+| Moon and trees | 1.50× | 1.58× | 1.51× | 1.63× |
+| Train | 1.62× | 1.42× | 1.66× | 1.33× |
+
+### 6.3 What explains the gap
+
+The equal-score format term accounted for **62–93%** of the savings at native width across the four public photos and both Sharp versions. The lower AVIF default score accounted for the other **7–38%**. The share changed with the output width. [Native savings chart](Charts/phone_Default_Gap.png), [byte and quality breakdown](Charts/phone_Default_Gap.csv)
+
+Hold the photo, width and Sharp version fixed. Let `A` and `W` be the measured default file sizes and `A at W score` the estimated AVIF size at the WebP default's score. The observed saving `W − A` is the sum of `W − A at W score` for the equal-score format difference and `A at W score − A` for the difference in quality. A negative term means that factor raised AVIF's size. [Decomposition code](Code/Results/Phone_Charts.ts)
+
+On the **6016 px Tagaytay landscape** in 0.33.5, the default AVIF saved **2,244,969 bytes**. At the WebP default's score of **76.12**, the AVIF size estimate was **3,943,542 bytes**. The equal-score saving was **1,445,482 bytes** (64% of the default saving), and the rest was **799,487 bytes** (36%) from the lower score of the default AVIF. At score 85 the estimated size ratio was **1.35×**. [Byte and quality breakdown](Charts/phone_Default_Gap.csv), [matched quality data](Charts/phone_Matched.csv)
+
+In **Sharp 0.35.5** on the same photo, the default byte ratios at 640 and 8064 px were close (**2.27×** and **2.28×**), but the savings broke down differently. At **640 px**, the format term was **20,377 bytes** (41%) and the quality term **29,412 bytes** (59%). At **8064 px**, the format term was **3,462,320 bytes** (75%) and the quality term **1,141,709 bytes** (25%). The ratio alone hides that difference. [Byte and quality breakdown](Charts/phone_Default_Gap.csv)
+
+At the common width of **3840 px**, the older defaults gave ratios from **1.49×** on the landscape to **2.66×** inside the train. With Sharp 0.35.5, the range was **2.01–2.18×**, with the low-light trees reaching the high end. On the same Tagaytay frame in 0.35.5, the ratio went from **2.27× at 640** to **2.10× at 3840** and **2.28× at 8064**. Scene detail, noise and the processing done by the phones vary together in this sample. The fixed-width comparison measures their combined effect, and the per-photo sweep measures what happens when the same frame grows. [Default size ratios](Charts/phone_Defaults.png), [source cameras and ISO](Images/licences.md#phone-originals)
+
+Different dimensions can produce a sevenfold gap at the defaults. The original-size library WebP in 0.33.5 weighed **5,440,956 bytes**, **3.81×** its own 3200 px WebP. At 3200 px the default WebP was **1.84×** its AVIF (**776,959 bytes**). Combining the two steps gives **7.003×**. The source and outputs from the earlier site test are unavailable, so this is a measured condition under which that ratio appears. [Default data](Charts/phone_Defaults.csv)
+
+At the same **6016 px** width, the 0.35.5 landscape gave **6.92×** when AVIF quality was deliberately lowered to **20**. The AVIF then weighed **778,865 bytes** and scored **18.25**, against **5,389,024 bytes** and **76.12** for the default WebP. Of the saved bytes, about **41%** came from the estimated equal-score format advantage and **59%** from the quality drop. At quality 10 the ratio reached **10.63×** and AVIF scored **−7.77**. [Lower-quality encodes](Data/phone_Sevenfold.csv), [equal-score comparison](Charts/phone_Default_Gap.csv)
+
+### 6.4 Cost on a laptop
+
+On the laptop, Sharp 0.35.5 took **9.26–56.64 s** for a native AVIF and **1.20–22.17 s** for a native WebP. The largest accepted peaks were **2,009 MiB** and **653 MiB**, respectively. In Sharp 0.33.5 the library AVIF took **45.40 s** against **49.23 s** for WebP, so the time ordering differed on that pair. The laptop was in use, so compare these rough figures within this run. The time column is the median of five accepted runs from source decode through encoded buffer. RSS is the highest process peak among those five runs. [Laptop time chart](Charts/phone_Native_Cost.png), [laptop memory chart](Charts/phone_Native_Memory.png), [chart data](Charts/phone_Native_Cost.csv), [all attempts and load](Data/phone_Timings.csv), [machine](machine.md#laptop--full-frame-phone-photos)
+
+| Native frame | 0.33.5 AVIF / WebP (s) | 0.35.5 AVIF / WebP (s) | 0.33.5 AVIF / WebP peak (MiB) | 0.35.5 AVIF / WebP peak (MiB) |
+|---|---:|---:|---:|---:|
+| Tagaytay, 8064 × 6048 | 39.81 / 25.15 | 56.64 / 20.42 | 1969 / 602 | 2009 / 653 |
+| State Library, 8064 × 6048 | 45.40 / 49.23 | 54.56 / 22.17 | 1823 / 409 | 1828 / 411 |
+| Moon and trees, 4080 × 3072 | 8.14 / 1.39 | 15.70 / 1.78 | 555 / 150 | 608 / 205 |
+| Train, 4032 × 3024 | 5.53 / 1.16 | 9.26 / 1.20 | 518 / 134 | 567 / 184 |
+
+### 6.5 The author's own phone photos
+
+In this second set, the default WebP files ranged from **1.43–5.88×** the size of AVIF in Sharp 0.33.5 and **1.45–2.78×** in 0.35.5. Each version contributed **76** pairs. With 0.35.5, AVIF scored higher in **14 of 76** pairs. With 0.33.5, WebP scored higher in every pair. [Aggregate byte counts and score differences](Charts/own_Phone_Defaults.csv)
+
+The **17** files are **16 JPEGs and one PNG**, ranging from **0.61 to 7.56 MB**. Sixteen native widths were under 6016 px. The additional 8160 px original could use the whole breakpoint ladder. Every fitting breakpoint contributes to the overall figures. The per-width figures use groups of at least three photos, and the overall medians count each photo-width pair equally. [Input counts](Data/own_Phone_Corpus.csv), [measurement code](Code/Measure/Own_Photos.ts), [summary code](Code/Results/Own_Phone_Summary.ts)
+
+| Sharp | Default pairs | Median WebP bytes ÷ AVIF bytes | Median WebP score minus AVIF |
+|---|---:|---:|---:|
+| 0.33.5 | 76 | 2.07× | 8.56 points |
+| 0.35.5 | 76 | 1.91× | 4.68 points |
+
+All **four** selected native frames bracketed both target scores in both versions. At score 85 the median ratio was about **1.3×**, with one range extending below 1. [Native matched aggregates](Charts/own_Phone_Matched.csv)
+
+| Sharp | Score 75 median (range) | Score 85 median (range) |
+|---|---:|---:|
+| 0.33.5 | 1.54× (1.06–2.16×) | 1.30× (0.95–3.49×) |
+| 0.35.5 | 1.59× (1.18–2.03×) | 1.31× (1.08–3.60×) |
 
 ## Material for the posts
 
-1. **What to ship for photographs.** JPEG XL is already on by default in two more major browsers. The AVIF lead can shrink with width, and on the Blue Marble at 3200 px WebP costs less at the high-quality target. [Browser reach](Charts/browser_Reach.csv), [equal-quality bytes by kind](Charts/quality_By_Kind.csv), [width sweep](Charts/width_Effect.csv), [photo crops at 85](Charts/crop_lost_Horse_Valley_85.png)
-2. **When screenshots need exact pixels.** The 1280 × 4598 case can favour lossy AVIF at a score above 90, while some 4:2:0 text encodes never reach 85. [Lossless UI chart](Charts/lossless_UI.csv), [chroma comparison](Charts/chroma_Text.csv), [text at 70](Charts/crop_text_Page_70.png), [text at 85](Charts/crop_text_Page_85.png), [gradient crops](Charts/crop_gradient_85.png)
-3. **What the image choices cost a build.** The same Sharp default settings produce different AVIFs across versions, and the historical runtime reproduces the six deployed files. [Encode cost](Charts/encode_Cost.csv), [decode cost](Charts/decode_Cost.csv), [100-image build example](Charts/build_Example.csv), [shipped site pairs](Charts/site_Pairs.csv), [matched alternatives](Charts/site_Tradeoffs.csv)
+1. **Which image format to ship, measured.** Start with the score-85 photo sizes and the width sweeps, then use the exact-pixel graphics chart and the text and gradient crops for UI. Use the g12 charts to put encoder effort and decoding in context. [Browser reach](Charts/browser_Reach.csv), [photo bytes](Charts/quality_By_Kind.png), [first-round widths](Charts/width_Effect.png), [full-frame phone comparison](Charts/phone_Matched.png), [author's matched aggregates](Charts/own_Phone_Matched.csv), [photo crops at 85](Charts/crop_lost_Horse_Valley_85.png), [lossless graphics](Charts/lossless_UI.png), [text at 70](Charts/crop_text_Page_70.png), [gradient crop](Charts/crop_gradient_85.png), [encode cost](Charts/encode_Cost.png), [decode cost](Charts/decode_Cost.png)
+2. **What Astro's image defaults really ship.** Start with the default size and score charts and the 1:1 public phone crops. The equal-score byte breakdown shows how much of the saving comes from the different quality delivered. The author's aggregate data adds a second set, and the laptop charts give the cost at native width. The shipped pairs and the g12 build model give the site and build context. [Default size ratios](Charts/phone_Defaults.png), [default scores](Charts/phone_Default_Scores.png), [default phone crops](Charts/crop_Phone_Defaults.png), [byte breakdown](Charts/phone_Default_Gap.png), [author's aggregate defaults](Charts/own_Phone_Defaults.csv), [laptop encode time](Charts/phone_Native_Cost.png), [laptop encode memory](Charts/phone_Native_Memory.png), [shipped site pairs](Charts/site_Pairs.csv), [100-image build example](Charts/build_Example.png)

@@ -12,8 +12,8 @@ export function reference_Dir(paths: Paths, step: string) {
   return join(paths.generated, step, "References");
 }
 
-export function quality_Log(paths: Paths, step: string, file: string) {
-  return new Quality_Log(join(paths.generated, step, "Encodes"), new Csv_Log(join(paths.data, file)));
+export function quality_Log(paths: Paths, step: string, file: string, reuse_Identical_Scores = false) {
+  return new Quality_Log(join(paths.generated, step, "Encodes"), new Csv_Log(join(paths.data, file)), reuse_Identical_Scores);
 }
 
 export async function run_Core(paths: Paths) {

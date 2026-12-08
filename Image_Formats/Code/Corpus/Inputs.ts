@@ -26,7 +26,7 @@ export const Inputs = {
 } as const;
 
 export type Input_Id = keyof typeof Inputs;
-export type Reference = { id: string; kind: string; width: number; height: number; alpha: boolean; path: string; rgb: string };
+export type Reference = { id: string; kind: string; width: number; height: number; alpha: boolean; path: string; rgb?: string };
 export type Width_Input = keyof typeof Defaults.width_Study;
 const Wide_Crop = { left: 0, top: 1800, width: 7360, height: 1840 };
 
@@ -37,14 +37,13 @@ export async function assert_File(path: string) {
   }
 }
 
-export async function prepare_Reference(
+export async function prepare_Png_Reference(
   id: string, kind: string, reference_Dir: string, source: string | Buffer, width: number, alpha = false,
   crop?: typeof Wide_Crop,
 ): Promise<Reference> {
   await mkdir(reference_Dir, { recursive: true });
   if (typeof source === "string") await assert_File(source);
   const path = join(reference_Dir, `${id}-${width}.png`);
-  const rgb = join(reference_Dir, `${id}-${width}.ppm`);
   const image = sharp(source).autoOrient();
   if (crop) image.extract(crop);
   const resized = image.resize({ width, withoutEnlargement: true }).toColourspace("srgb");
@@ -53,11 +52,22 @@ export async function prepare_Reference(
   if (info.width !== width || (info.channels === 4) !== alpha) {
     throw new Error(`${id} did not produce the requested ${width}px, alpha=${alpha}. Check the source size and channel count.`);
   }
+  return { id, kind, width, height: info.height, alpha, path };
+}
+
+export async function prepare_Reference(
+  id: string, kind: string, reference_Dir: string, source: string | Buffer, width: number, alpha = false,
+  crop?: typeof Wide_Crop,
+) {
+  const ref = await prepare_Png_Reference(id, kind, reference_Dir, source, width, alpha, crop);
+  // Only cjpeg uses a PPM copy. Phone references go directly to the perceptual metric.
   if (!alpha) {
-    const pixels = await sharp(path).toColourspace("srgb").removeAlpha().raw().toBuffer();
-    await writeFile(rgb, Buffer.concat([Buffer.from(`P6\n${width} ${info.height}\n255\n`), pixels]));
+    const rgb = join(reference_Dir, `${id}-${width}.ppm`);
+    const pixels = await sharp(ref.path).toColourspace("srgb").removeAlpha().raw().toBuffer();
+    await writeFile(rgb, Buffer.concat([Buffer.from(`P6\n${width} ${ref.height}\n255\n`), pixels]));
+    ref.rgb = rgb;
   }
-  return { id, kind, width, height: info.height, alpha, path, rgb };
+  return ref;
 }
 
 export async function prepare_Input(id: Input_Id, width: number, image_Dir: string, reference_Dir: string) {

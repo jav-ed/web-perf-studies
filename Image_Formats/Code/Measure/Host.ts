@@ -3,7 +3,7 @@ import { join } from "node:path";
 
 export const Threads = 4;
 const Priority = ["nice", "-n", "19", "ionice", "-c", "3"];
-const Time_Program = process.env.PERF_TIME ?? "/usr/bin/time";
+export const Time_Program = process.env.PERF_TIME ?? "/usr/bin/time";
 const Cgroup_Dir = join("/sys/fs/cgroup", readFileSync("/proc/self/cgroup", "utf8").trim().split("::")[1] ?? ".");
 
 export type Run = {
@@ -36,6 +36,10 @@ function count_Oom_Kills() {
 export function check_Tools(timing: boolean) {
   const programs = ["nice", "ionice", "bun", "cjpeg", "oxipng", "cwebp", "avifenc", "avifdec", "cjxl", "djxl", "ssimulacra2"];
   if (timing) programs.push(Time_Program, "ffmpeg");
+  require_Programs(programs);
+}
+
+export function require_Programs(programs: string[]) {
   for (const program of programs) {
     if (!Bun.which(program)) {
       throw new Error(`Executable ${program} is missing. Install the prerequisites in Code/readme.md or set PERF_TIME to GNU time.`);

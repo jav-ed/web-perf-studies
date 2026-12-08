@@ -1,0 +1,3 @@
+image,sharp_version,format,quality,frame_width,frame_height,crop_left,crop_top,crop_width,crop_height,frame_bytes,frame_score
+library,0.35.5,avif,50,8064,6048,1640,3360,424,296,2610876,66.56716746
+library,0.35.5,webp,80,8064,6048,1640,3360,424,296,5440956,72.30022238

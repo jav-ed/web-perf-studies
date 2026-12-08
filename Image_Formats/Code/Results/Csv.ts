@@ -25,8 +25,9 @@ export class Csv_Log {
   private readonly path: string;
   private columns: string[] | undefined;
 
-  constructor(path: string) {
+  constructor(path: string, columns?: string[]) {
     this.path = path;
+    this.columns = columns;
   }
 
   add(row: Row) {

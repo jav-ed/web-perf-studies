@@ -96,7 +96,7 @@ const numeric = (row: Record<string, string>, field: string) => {
   return value;
 };
 
-function summarize_Timings(rows: Record<string, string>[]) {
+export function summarize_Timings(rows: Record<string, string>[]) {
   return group_By(rows, (row) => [row.scenario, row.phase, row.image, row.width, row.profile].join(":")).map((group) => {
     const clean = group.filter((row) => row.status === "accepted");
     const first = clean[0] ?? group[0];
